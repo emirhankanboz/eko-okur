@@ -18,6 +18,16 @@ const COPIES = [
   ['admin/lib/firebase_options.example.dart', 'admin/lib/firebase_options.dart'],
   ['app/android/app/google-services.example.json', 'app/android/app/google-services.json'],
 ];
+// Android, google-services.json'daki Firebase uygulamasını Dart'tan ÖNCE başlatır. Anahtar ve depolama kovası emulator
+// seçenekleriyle (app/lib/core/firebase_init.dart) aynı değilse açılış [core/duplicate-app] ile durur. Bu yüzden örnek dosya
+// demo-eko-okur değerlerini taşır; sahte anahtar da tek tanımından (env.dart) okunur.
+const KEY_PLACEHOLDER = 'EMULATOR_DEMO_API_KEY';
+function emulatorDemoApiKey() {
+  const env = fs.readFileSync(path.join(ROOT, 'app/lib/core/env.dart'), 'utf8');
+  const m = /emulatorDemoApiKey\s*=((?:\s*'[^']*')+)\s*;/.exec(env);
+  if (!m) throw new Error('app/lib/core/env.dart içinde emulatorDemoApiKey bulunamadı.');
+  return [...m[1].matchAll(/'([^']*)'/g)].map((x) => x[1]).join('');
+}
 const SKIP_DIRS = new Set(['.git', 'node_modules', 'build', '.dart_tool', '.gradle', 'emulator-data', 'ephemeral', 'Pods']);
 const EXT = /\.(ts|js|dart|ps1|py|json|html)$|^\.(firebaserc|gitignore)$/;
 
@@ -33,7 +43,8 @@ for (const [from, to] of COPIES) {
   const target = path.join(ROOT, to);
   if (fs.existsSync(target)) console.log(`var, dokunulmadı: ${to}`);
   else {
-    fs.copyFileSync(path.join(ROOT, from), target);
+    const text = fs.readFileSync(path.join(ROOT, from), 'utf8');
+    fs.writeFileSync(target, text.includes(KEY_PLACEHOLDER) ? text.split(KEY_PLACEHOLDER).join(emulatorDemoApiKey()) : text);
     console.log(`oluşturuldu: ${to}`);
   }
 }

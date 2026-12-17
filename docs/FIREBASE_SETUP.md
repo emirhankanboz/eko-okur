@@ -23,6 +23,9 @@ cd admin; flutterfire configure --project=<proje-id> --platforms=web; cd ..
   `functions/src/config.ts` içindeki `CLOSED_TEST.projectId` eski kalırsa sunucudaki kapalı test kapısı devreye girmez.
 - `flutterfire configure` gerçek `firebase_options.dart` ve `google-services.json` / `GoogleService-Info.plist` dosyalarını
   üretir. Hepsi `.gitignore` kapsamındadır.
+- Android, `google-services.json` dosyasını Flutter'dan önce okur. Gerçek projenizin dosyası yerindeyken emulator modu
+  `[core/duplicate-app]` hatasıyla açılmaz. Emulator'a dönmek için dosyayı depo dışına taşıyıp
+  `node scripts\init-firebase-config.js` çalıştırın; canlı derlemeden önce gerçek dosyayı geri koyun.
 - Destek e-postasını değiştirin: `support@eko-okur.invalid` (`app/lib/core/legal_config.dart`, `docs/legal/terms/*.txt`,
   ardından `python scripts/build_terms_dart.py` ve `python scripts/build_legal_pages.py`; testlerdeki beklenen değer).
 

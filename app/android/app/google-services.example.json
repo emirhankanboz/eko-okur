@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "000000000000",
-    "project_id": "your-firebase-project-id",
-    "storage_bucket": "your-firebase-project-id.firebasestorage.app"
+    "project_number": "1234567890",
+    "project_id": "demo-eko-okur",
+    "storage_bucket": "demo-eko-okur.appspot.com"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:000000000000:android:0000000000000000",
+        "mobilesdk_app_id": "1:1234567890:android:0000000000000000",
         "android_client_info": {
           "package_name": "com.ekookur.eko_okur"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "YOUR_FIREBASE_API_KEY"
+          "current_key": "EMULATOR_DEMO_API_KEY"
         }
       ],
       "services": {
