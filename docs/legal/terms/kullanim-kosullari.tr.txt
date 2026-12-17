@@ -1,0 +1,72 @@
+EKO OKUR KULLANIM KOŞULLARI
+
+Hizmet sağlayıcı: [Hizmet sağlayıcı gerçek kişinin adı soyadı ve resmî adresi — proje sahibi sağlayacak]
+İletişim: support@eko-okur.invalid
+Sürüm ve yürürlük tarihi: [sürüm ve yürürlük tarihi]
+
+Bu koşullar, Eko Okur mobil uygulamasının ve ilgili web sayfalarının kullanımını düzenler. Eko Okur bireysel olarak yayımlanır; hizmet sağlayıcı yukarıda adı belirtilen gerçek kişidir. Bu koşulların kabulü uygulamayı kullanmak için zorunludur. Kişisel verilerinizin nasıl işlendiği bu koşullarda değil, ayrı olarak sunulan KVKK Aydınlatma Metni ve Gizlilik Politikası'nda açıklanır. İsteğe bağlı bilgilendirme e-postalarına ilişkin açık rıza da bu koşullardan ayrıdır; açık rıza vermemeniz uygulamanın temel özelliklerini kullanmanızı engellemez.
+
+1. Hizmetin kapsamı
+• Eko Okur; okuduğunuz kitapları kaydedebildiğiniz, çevre dostu faaliyetlerinizi girebildiğiniz, bilgi yarışmaları ve Atık Avcısı oyunuyla XP (deneyim puanı) kazanabildiğiniz, arkadaş ekleyip arkadaşlarınızla düello yapabildiğiniz ve sıralamada yer alabildiğiniz bir uygulamadır.
+• Biriktirdiğiniz XP ile Market bölümündeki ödüller için talep oluşturabilirsiniz.
+• Uygulamada özel mesajlaşma, reklam veya uygulama içi satın alma yoktur.
+• Hizmet olduğu gibi sunulur; özellikler, görevler, XP kuralları ve ödüller zaman içinde değişebilir. Önemli değişiklikler 9. bölüme göre bildirilir.
+
+2. Hesap oluşturma
+• Hesap oluşturmak ve uygulamayı kullanmak ücretsizdir.
+• Hesap bir e-posta adresi ve şifreyle oluşturulur. Kullanıcı adı ve görünen ad olarak gerçek adınızı da bir takma adı da kullanabilirsiniz; ikisi de zorunlu değildir. Kullanıcı adınız ve görünen adınız diğer kullanıcılara gösterilir; bu nedenle okul, adres veya telefon gibi bilgileri adlarınızda paylaşmamanızı öneririz. Profil görseli olarak yalnızca uygulamadaki hazır avatarlar kullanılabilir.
+• Şifrenizi kimseyle paylaşmayın. Hesabınızda yapılan işlemlerden, şifrenizi başkasıyla paylaşmanız sonucu oluşanlar dahil, siz sorumlusunuz.
+• Çocuk kullanıcılar: uygulama her yaştan kullanıcıya açıktır ve yaş bilgisi istenmez. 18 yaşından küçük kullanıcıların bu koşulları velileriyle birlikte okumaları önerilir. [çocukların koşulları kabulü, ehliyet ve veli onayına ilişkin hüküm — hukukçu kararı].
+
+3. Adil kullanım kuralları
+Aşağıdakiler yasaktır:
+• Haksız avantaj sağlamak için birden fazla hesap açmak veya kullanmak (ör. kendi hesaplarınız arasında düello yapmak, sıralamayı veya ödül stoklarını etkilemek).
+• Okumadığınız kitapları, gerçek olmayan kitap bilgilerini veya aynı kitabı tekrar tekrar kaydetmek; gerçekleşmemiş çevre faaliyetleri girmek.
+• Otomatik araçlar, uygulamanın veya sunucuların değiştirilmesi, hata veya açıklardan yararlanma ya da başka yollarla XP, sıralama, düello veya görev sonuçlarını manipüle etmek.
+• XP'yi, hesabı veya ödül hakkını satmak, satın almak, devretmek veya bunlar karşılığında menfaat sağlamak.
+• Kullanıcı adında, görünen adda, kitap değerlendirmelerinde veya şikâyet açıklamalarında hakaret, tehdit, taciz, nefret söylemi, müstehcenlik veya başkasının kişisel bilgisini içeren ifadeler kullanmak; başka bir kişiyi taklit etmek.
+• Şikâyet sistemini kötüye kullanmak (ör. bilerek gerçeğe aykırı şikâyette bulunmak).
+
+4. İçerik denetimi ve yönetici işlemleri
+• Kayıt ve ad değişikliğinde kullanıcı adları ve görünen adlar uygunsuz kelimelere karşı otomatik olarak denetlenir.
+• Diğer kullanıcıları uygulama içinden şikâyet edebilir ve engelleyebilirsiniz. Şikâyetler yönetici tarafından incelenir; şikâyet ettiğiniz kişiye kimliğiniz gösterilmez. Şikâyet sonuçlandığında şikâyet eden kişiye ayrıca bildirim gönderilmez.
+• Eklediğiniz kitaplar XP verilmeden önce yönetici incelemesinden geçer. Sahte veya kurallara aykırı kitap kayıtları gerekçesi belirtilerek reddedilebilir; ret kararı ve gerekçesi uygulamada size gösterilir.
+• Onaylanmış bir kitap kaydının sahte olduğu veya kurallara aykırı olduğu sonradan anlaşılırsa yönetici kaydı gerekçeli olarak silebilir ve o kitaptan kazanılan XP'yi geri alabilir. Bu durumda uygulamada size bildirim gösterilir; geri alınan XP, XP geçmişinizde görünür. Harcanmış XP'nin geri alınamayan kısmı bakiyenizden düşülemez; bu durumda toplam XP'niz düzeltilir.
+• Ciddi veya tekrarlanan ihlallerde hesabınız yönetici tarafından kalıcı olarak silinebilir. Uygulamada hesap askıya alma yoktur; yönetici tarafından silinen hesap geri getirilemez (bkz. 7. bölüm).
+• Yönetici işlemleri gerekçeli olarak yapılır ve kayıt altına alınır. Bu işlemlere 8. bölümdeki yolla itiraz edebilirsiniz.
+
+5. XP ve ödüller
+• XP yalnızca uygulama içinde kullanılan bir puandır. Parasal değeri yoktur; paraya çevrilemez, satılamaz, başka bir hesaba devredilemez ve miras yoluyla geçmez.
+• Ödül talebi oluşturmak için e-posta adresinizi doğrulamanız ve hesabınızın en az 3 günlük olması gerekir. Aynı anda en fazla 2 bekleyen talebiniz olabilir ve aynı ödül için yalnızca bir bekleyen talep oluşturabilirsiniz.
+• Ödüller mevcut stoklarla sınırlıdır. Stok tükenen ödül için talep oluşturulamaz.
+• Talep oluşturduğunuzda ödülün XP bedeli harcanabilir XP'nizden düşülür. Talebiniz incelenir ve teslim ayrıntıları için 1–3 iş günü içinde hesabınıza kayıtlı e-posta adresine yazmayı hedefleriz. Bu iletişim, isteğe bağlı bilgilendirme e-postalarına açık rıza vermenize bağlı değildir.
+• Uygulama teslimat adresi istemez. Fiziksel bir ödülün teslimi için yalnızca gerekli bilgiler (alıcının adı, adresi ve telefonu) destek e-postası üzerinden istenir; bu bilgiler teslimat tamamlandıktan sonra, iptal edilen veya teslim edilemeyen taleplerde ise talebin kapandığı tarihten itibaren 30 gün saklanır ve silinir. 18 yaşından küçük kullanıcıların teslimat işlemlerini velileriyle birlikte yürütmeleri gerekir; gerektiğinde veliyle iletişim kurulur. [veli kimliğinin ve çocukla bağının doğrulanması — hukukçu kararı].
+• Talep teslim edildiğinde "tamamlandı" olarak işaretlenir; tamamlanmış bir talep sonradan keyfî olarak değiştirilmez veya geri alınmaz.
+• Hileli olduğu anlaşılan veya kurallara aykırı talepler gerekçesi belirtilerek reddedilebilir. Reddedilen talebin XP bedeli harcanabilir XP'nize, ödül de stoğa iade edilir. Talebin dayandığı XP haksız kazanılmışsa bu XP 4. bölüme göre ayrıca geri alınabilir.
+• Hesabınızı sildiğinizde bekleyen talepleriniz iptal edilir ve ödüller stoğa iade edilir; hesapla birlikte XP de silindiğinden XP iadesi yapılamaz.
+
+6. Fikri haklar
+• Uygulamanın tasarımı, logosu, avatarları, soruları ve diğer içerikleri hizmet sağlayıcıya veya lisans verenlerine aittir. Açık kaynak bileşenlerin lisansları uygulamadaki lisans sayfasında yer alır.
+• Uygulamaya girdiğiniz kitap değerlendirmeleri ve adlar size aittir; bunları yalnızca hizmetin sunulması için kullanırız.
+
+7. Hesabın sona ermesi
+• Hesabınızı istediğiniz zaman ücretsiz olarak uygulama içinden (Profil > Gizlilik ve Güvenlik > Hesabımı sil) veya support@eko-okur.invalid adresine e-posta göndererek silebilirsiniz. E-posta ile gelen taleplere 3 iş günü içinde ilk yanıtı vermeyi hedefleriz; hesap, sahipliği güvenli şekilde doğrulandıktan sonra silinir. Doğrulanamayan talepte hesap silinmez. Bunun için şifreniz veya size gönderilen doğrulama kodları hiçbir zaman istenmez.
+• Hesap silme kalıcıdır ve geri alınamaz. Silinen hesap, XP, kitaplar ve rozetler geri getirilemez. Silinen verilerin kapsamı ve saklanabilecek sınırlı kayıtlar Hesap Silme Politikası'nda açıklanır.
+
+8. İtiraz ve destek
+• Kitap reddi, kitap silme, XP geri alma, ödül talebi reddi veya hesap silme kararlarına, kararı öğrendiğiniz tarihten itibaren 30 gün içinde support@eko-okur.invalid adresine e-posta göndererek itiraz edebilirsiniz.
+• İtirazlara 7 iş günü içinde yanıt vermeyi hedefleriz. Şu anda tek bir yönetici bulunduğundan itirazınız aynı yönetici tarafından yeniden incelenir. Silinmiş bir hesap itiraz sonucunda da geri getirilemez.
+• İşlemin hatalı olduğu anlaşılırsa size gerekçeli açıklama yapılır, hatalı işlem kayıt altına alınır ve tekrarını önleyecek önlemler değerlendirilir; hatalı reddedilen ödül talebi yeniden değerlendirilebilir, hesabı silinen kullanıcıya yeni hesap açmada yardımcı olunabilir. Uygulamada silinen hesabı veya kitabı geri yükleme ve elle XP ekleme aracı yoktur; diğer telafi yolları olayın niteliğine ve yasal yükümlülüklere göre değerlendirilir.
+• Teknik olarak geri yükleme yapılamaması ve bu itiraz yolu, yasal haklarınızı (KVKK kapsamındaki başvuru hakları, tüketici hakları ve tazminat hakları dahil) ortadan kaldırmaz veya sınırlamaz.
+
+9. Koşullardaki değişiklikler
+• Bu koşullar güncellenebilir. Esaslı değişiklikler yürürlüğe girmeden önce uygulama içinde bildirilir: [önceden bildirim süresi — hukukçu kararı].
+• Yeni koşullar yürürlüğe girdiğinde yeniden kabul etmeniz istenir. Yeni koşulları kabul etmezseniz uygulamanın normal özelliklerini kullanamazsınız; ancak hesabınızı silme, hukuki metinlere erişme, destek ve itiraz yollarını kullanma ve açık rızanızı geri çekme imkânınız devam eder.
+• Yalnızca yazım veya biçim düzeltmesi gibi esaslı olmayan değişikliklerde yeniden kabul istenmez.
+• Her sürümün numarası ve yürürlük tarihi bu sayfada gösterilir.
+
+10. Sorumluluk, uygulanacak hukuk ve iletişim
+• Hizmetin kesintisiz veya hatasız olacağı garanti edilmez. Yasal olarak sınırlanamayan sorumluluklar saklıdır: [sorumluluk hükmü — hukukçu kararı].
+• Bu koşullara Türk hukuku uygulanır. Yetkili merci: [yetkili mahkeme / tüketici hakem heyeti hükmü — hukukçu kararı].
+• Bu koşullar Türkçe ve İngilizce olarak sunulur. İki metin arasında anlam farklılığı olması hâlinde, emredici hukuk kuralları ve kullanıcıların yasal hakları saklı kalmak üzere Türkçe metin esas alınır. [dil önceliği hükmü — hukukçu değerlendirmesi].
+• İletişim: support@eko-okur.invalid.

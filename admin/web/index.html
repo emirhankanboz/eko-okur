@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+  <!-- Açılış göstergesi telefonda doğru ölçeklensin diye. Flutter motoru açılışta bu etiketi kaldırıp aynı değerle
+       kendi etiketini ekler; panel açıldıktan sonraki davranış değişmez. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="eko_okur_admin">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Eko Okur Yönetim</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Açılış yükleme göstergesi (2026-12-05): panel kodu (main.dart.js, CanvasKit, Firebase SDK) inene kadar boş beyaz
+       ekran yerine logo + gösterge. Harici kütüphane yok; renkler panel temasıyla aynı (core.dart AppColors).
+       Flutter ilk kareyi çizince ("flutter-first-frame") tamamen kaldırılır. -->
+  <style>
+    html, body { margin: 0; min-height: 100%; background: #F7F5F0; }
+    #eko-splash {
+      position: fixed; inset: 0; z-index: 2147483647;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 24px; box-sizing: border-box; background: #F7F5F0; color: #1D2321;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      transition: opacity .25s ease;
+    }
+    #eko-splash.eko-hide { opacity: 0; pointer-events: none; }
+    #eko-splash .eko-logo {
+      width: 96px; height: 96px; border-radius: 24px; display: block;
+      box-shadow: 0 8px 24px rgba(19, 32, 26, .18);
+    }
+    #eko-splash .eko-title { margin-top: 18px; font-size: 18px; font-weight: 600; letter-spacing: .2px; }
+    #eko-splash .eko-spinner {
+      margin-top: 22px; width: 28px; height: 28px; box-sizing: border-box; border-radius: 50%;
+      border: 3px solid #E1F0E8; border-top-color: #1E7A57; animation: eko-spin .9s linear infinite;
+    }
+    @keyframes eko-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { #eko-splash .eko-spinner { animation-duration: 2.4s; } }
+    #eko-splash .eko-slow {
+      display: none; margin-top: 22px; max-width: 340px; text-align: center;
+      font-size: 14px; line-height: 1.5; color: #5E6864;
+    }
+    #eko-splash.eko-is-slow .eko-slow { display: block; }
+    #eko-splash .eko-reload {
+      margin-top: 14px; padding: 10px 22px; border: 0; border-radius: 10px; cursor: pointer;
+      background: #1E7A57; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600;
+    }
+    #eko-splash .eko-reload:hover { background: #155F43; }
+    #eko-splash .eko-reload:focus-visible { outline: 3px solid #E1F0E8; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <div id="eko-splash" role="status" aria-live="polite" aria-busy="true">
+    <img class="eko-logo" src="splash/eko-okur-logo.png" alt="Eko Okur" width="96" height="96">
+    <div class="eko-title">Eko Okur Yönetim</div>
+    <div class="eko-spinner" aria-hidden="true"></div>
+    <div class="eko-slow">
+      <div>Panel beklenenden uzun sürede yükleniyor. İnternet bağlantını kontrol edip sayfayı yenileyebilirsin.</div>
+      <button type="button" class="eko-reload">Sayfayı yenile</button>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var splash = document.getElementById('eko-splash');
+      if (!splash) return;
+      var SLOW_MS = 15000;
+      function showSlow() { splash.className += ' eko-is-slow'; }
+      var slowTimer = setTimeout(showSlow, SLOW_MS);
+      function onResourceError(e) {
+        var t = e && e.target;
+        if (t && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) { clearTimeout(slowTimer); showSlow(); }
+      }
+      window.addEventListener('error', onResourceError, true);
+      splash.querySelector('.eko-reload').addEventListener('click', function () { window.location.reload(); });
+      window.addEventListener('flutter-first-frame', function () {
+        clearTimeout(slowTimer);
+        window.removeEventListener('error', onResourceError, true);
+        splash.setAttribute('aria-busy', 'false');
+        splash.className += ' eko-hide';
+        setTimeout(function () { if (splash.parentNode) splash.parentNode.removeChild(splash); }, 300);
+      }, { once: true });
+    })();
+  </script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+# Node / Functions
+functions/node_modules/
+functions/lib/
+*.log
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+database-debug.log*
+pubsub-debug.log*
+
+# Firebase
+.firebase/
+emulator-data/
+functions/.runtimeconfig.json
+functions/.env*
+service-account*.json
+
+# Flutter / Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/build/
+**/.packages
+**/pubspec.lock.bak
+
+# Android imzalama (ASLA commit etmeyin)
+**/android/key.properties
+**/*.jks
+**/*.keystore
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+*.iml
+.DS_Store
+
+# Gizli bilgiler (asla commit etmeyin)
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.kdbx
+*.p8
+*.key
+**/serviceAccount*.json
+**/*-adminsdk-*.json
+
+# Yerel makineye özgü Flutter dosyaları
+**/android/local.properties
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+
+# Claude Code yerel ayarları (kişisel izinler içerebilir)
+.claude/settings.local.json
+
+# Python önbellekleri (scripts/*.py)
+__pycache__/
+*.pyc
+
+# Yayın onayı: yetkili kişinin adını içerir; yerelde tutulur (örnek dosya release-approval.example.json commit edilir)
+docs/legal/release-approval.json
+
+# Kapalı test onayı: yetkili kişinin adını içerir; yerelde tutulur (örnek: closed-test-approval.example.json)
+docs/legal/closed-test-approval.json
+
+# ---------------- Herkese açık depo eklemeleri ----------------
+# Gerçek Firebase istemci yapılandırması (şablon: *.example dosyaları; scripts/init-firebase-config.js)
+**/google-services.json
+**/GoogleService-Info.plist
+**/firebase_options.dart
+app/firebase.json
+admin/firebase.json
+
+# Kimlik bilgileri ve servis hesabı anahtarları (Google'ın varsayılan indirme adları dahil)
+*credentials*.json
+client_secret*.json
+*firebase-adminsdk*.json
+*service[-_]account*.json
+your-firebase-project-id-*.json
+**/.secret.local
+*.runtimeconfig.json
+api-keys*.json
+secrets/
+*.ppk
+*.asc
+*.gpg
+
+# Gerçek veri, dışa aktarım ve yedekler
+**/firebase-export-*/
+*export*.json
+*.csv
+*.sqlite
+*.db
+*.zip
+*.7z
+*.tar.gz
+*.bundle
+*.bak
+backups/
+
+# Gerçek yarışma soruları (cevap anahtarı içerir)
+**/quiz-questions*.json
+**/*questions.private.*
+
+# Derleme çıktıları ve iOS imzalama
+*.apk
+*.aab
+*.ipa
+*.mobileprovision
+*.provisionprofile
+*.cer
+*.certSigningRequest
+ExportOptions.plist
+
+# Claude Code / yerel çalışma notları
+.claude/
+PROJECT_HANDOFF.md

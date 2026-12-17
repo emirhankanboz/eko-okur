@@ -1,0 +1,20 @@
+{
+  "_comment": "ÖRNEK — YÜRÜRLÜKTE DEĞİL. Yetkili kişi hukukçu onayından sonra AÇIKÇA doldurup release-approval.json adıyla kaydeder. legal-release-check.js bu dosyayı asla oluşturmaz; sürümler ve yapılandırma birebir eşleşmeli.",
+  "approvedBy": "[onaylayan kişinin adı soyadı]",
+  "approverRole": "[veri sorumlusu adına yetkili kişinin görevi]",
+  "approvedAt": "[YYYY-AA-GG]",
+  "lawyerReviewed": false,
+  "explicitlyConfirmed": false,
+  "statement": "Yürürlükteki aydınlatma metni, açık rıza metni ve kullanım koşullarının hukukçu tarafından incelendiğini ve üretimde yayımlanmasını onaylıyorum.",
+  "versions": {
+    "kvkkNotice": "[sürüm]",
+    "explicitConsent": "[sürüm]",
+    "terms": "[sürüm]"
+  },
+  "config": {
+    "dataControllerName": "[legal_config.dart ile aynı]",
+    "dataControllerAddress": "[aynı]",
+    "supportEmail": "[aynı]",
+    "hostingBaseUrl": "[aynı]"
+  }
+}

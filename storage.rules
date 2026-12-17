@@ -1,0 +1,17 @@
+rules_version = '2';
+
+// Ödül teslim kanıtları (2026-11-27'den itibaren): yalnızca SUNUCUDA yazılır (adminUploadClaimProof) ve okunur
+// (adminGetClaimProof). İkisi de yalnızca yöneticiye açıktır, Admin SDK kullanır ve bu kuralları atlar; görüntüleme
+// denetim kaydına yazılır. İstemci SDK'sıyla (Firebase API) yükleme/okuma dosyaya kuralları atlayan bir indirme erişim
+// anahtarı ekleyebildiğinden istemci ERİŞİMİ (okuma + yazma; yönetici dahil) tamamen kapalıdır.
+// Önceki kural (yönetici istemci okuma/yazma) yedekte: EkoOkur-backups/2026-11-27_1911/active-rules-before-activation/.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /claimProofs/{claimId}/{fileName} {
+      allow read, write: if false;
+    }
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

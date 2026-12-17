@@ -1,0 +1,50 @@
+name: eko_okur
+description: "Eko Okur - kitap okuma ve çevre bilincini birleştiren oyunlaştırılmış mobil uygulama."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.0
+  cloud_firestore: ^6.0.0
+  cloud_functions: ^6.0.0
+
+  # Durum yönetimi ve yardımcılar
+  provider: ^6.1.2
+  intl: any
+  uuid: ^4.5.1
+  google_fonts: ^6.2.1
+
+  # Harita (Kütüphaneler ekranı Google Maps bağlantısı açar; SDK/anahtar gerekmez)
+  url_launcher: ^6.3.1
+  shared_preferences: ^2.5.6
+  share_plus: ^13.3.1
+  gal: ^3.0.0
+  web: ^1.1.2
+  firebase_app_check: ^0.4.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  # gen-l10n: lib/l10n/*.arb dosyalarından AppLocalizations üretir (bkz. l10n.yaml).
+  generate: true
+  assets:
+    - assets/branding/
+    - assets/avatars/
+    - assets/flags/
+    # Inter + Manrope (SIL OFL 1.1; lisanslar bu klasörde). google_fonts paketi yazı tiplerini buradan yükler;
+    # çalışma anında Google'dan indirme kapalıdır (AppTheme.lockBundledFonts, 2026-11-28).
+    - assets/google_fonts/

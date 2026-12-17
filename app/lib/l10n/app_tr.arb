@@ -1,0 +1,1813 @@
+{
+  "@@locale": "tr",
+  "languagePickerTooltip": "Dil seçimi",
+  "@languagePickerTooltip": {
+    "description": "Dil seçici butonunun ipucu metni."
+  },
+  "languagePickerSemantics": "Dil: {language}. Değiştirmek için dokun.",
+  "@languagePickerSemantics": {
+    "description": "Dil seçici butonu için ekran okuyucu etiketi.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Türkçe"
+      }
+    }
+  },
+  "homeGreeting": "Hoş geldin, {name}",
+  "@homeGreeting": {
+    "description": "Ana sayfa başlığı; name = kullanıcının görünen adının ilk kelimesi (çevrilmez).",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Elifnur"
+      }
+    }
+  },
+  "homeGreetingAnonymous": "Hoş geldin",
+  "@homeGreetingAnonymous": {
+    "description": "Görünen ad yokken ana sayfa başlığı."
+  },
+  "homeProfileSemantics": "Profil",
+  "@homeProfileSemantics": {
+    "description": "Ana sayfadaki avatar butonunun ekran okuyucu etiketi."
+  },
+  "themeSwitchToLight": "Açık temaya geç",
+  "@themeSwitchToLight": {
+    "description": "Tema butonu ipucu (koyu temadayken)."
+  },
+  "themeSwitchToDark": "Koyu temaya geç",
+  "@themeSwitchToDark": {
+    "description": "Tema butonu ipucu (açık temadayken)."
+  },
+  "authLoginSubtitle": "Oku, doğayı koru, XP kazan.",
+  "@authLoginSubtitle": {
+    "description": "Giriş ekranı logo altı slogan."
+  },
+  "authEmailLabel": "E-posta",
+  "@authEmailLabel": {
+    "description": "E-posta alanı etiketi."
+  },
+  "authPasswordLabel": "Şifre",
+  "@authPasswordLabel": {
+    "description": "Şifre alanı etiketi."
+  },
+  "authPasswordRequired": "Şifre gerekli",
+  "@authPasswordRequired": {
+    "description": "Giriş ekranında şifre boşken doğrulama mesajı."
+  },
+  "authRememberMe": "Beni Hatırla",
+  "@authRememberMe": {
+    "description": "Oturumu cihazda açık tutma seçeneği."
+  },
+  "authForgotPassword": "Şifremi unuttum",
+  "@authForgotPassword": {
+    "description": "Şifre sıfırlama ekranına giden bağlantı."
+  },
+  "authLoginButton": "Giriş Yap",
+  "@authLoginButton": {
+    "description": "Giriş butonu."
+  },
+  "authGoToRegister": "Hesabın yok mu? Kayıt ol",
+  "@authGoToRegister": {
+    "description": "Giriş ekranından kayıt ekranına giden buton."
+  },
+  "registerTitle": "Kayıt Ol",
+  "@registerTitle": {
+    "description": "Kayıt ekranı başlığı (AppBar)."
+  },
+  "registerSubtitle": "Kitap oku, doğa için adım at, ödülleri topla.",
+  "@registerSubtitle": {
+    "description": "Kayıt ekranı logo altı slogan."
+  },
+  "commonConfirm": "Onayla",
+  "@commonConfirm": {
+    "description": "Onay penceresinin varsayılan onay butonu."
+  },
+  "commonCancel": "Vazgeç",
+  "commonSave": "Kaydet",
+  "commonClose": "Kapat",
+  "commonXp": "{xp} XP",
+  "@commonXp": {
+    "description": "Biçimlendirilmiş XP miktarı (xp = yerel biçimde sayı, ör. 15.000 / 15,000).",
+    "placeholders": {
+      "xp": {
+        "type": "String"
+      }
+    }
+  },
+  "rewardQuestCompleted": "Görev tamamlandı: +{xp} XP",
+  "@rewardQuestCompleted": {
+    "placeholders": {
+      "xp": {
+        "type": "String"
+      }
+    }
+  },
+  "rewardNewBadge": "Yeni rozet: {title} 🏅",
+  "@rewardNewBadge": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "errorNetwork": "Bağlantı hatası. İnternet bağlantını kontrol edip tekrar dene.",
+  "errorServerUnreachable": "Sunucuya ulaşılamadı. Lütfen tekrar dene.",
+  "errorSessionExpired": "Oturumun sona ermiş. Lütfen yeniden giriş yap.",
+  "errorUnexpected": "Beklenmeyen bir hata oluştu.",
+  "authErrorInvalidEmail": "Geçersiz e-posta adresi.",
+  "authErrorUserDisabled": "Bu hesap devre dışı bırakılmış.",
+  "authErrorWrongCredentials": "E-posta veya şifre hatalı.",
+  "authErrorEmailInUse": "Bu e-posta adresiyle zaten bir hesap var.",
+  "authErrorWeakPassword": "Şifre çok zayıf. En az 8 karakter kullan; harf ve rakam içersin.",
+  "authErrorTooManyRequests": "Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.",
+  "authErrorNoInternet": "İnternet bağlantısı yok.",
+  "authErrorRecentLogin": "Güvenlik için şifreni yeniden girmelisin.",
+  "authErrorGeneric": "Kimlik doğrulama hatası.",
+  "validationEmailRequired": "E-posta gerekli",
+  "validationEmailInvalid": "Geçerli bir e-posta gir",
+  "validationPasswordTooShort": "Şifre en az 8 karakter olmalı",
+  "validationPasswordLettersDigits": "Şifre harf ve rakam içermeli",
+  "validationUsernameFormat": "3–20 karakter; küçük harf, rakam ve _",
+  "validationRequired": "{label} gerekli",
+  "@validationRequired": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "validationMinLength": "{label} en az {min} karakter olmalı",
+  "@validationMinLength": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "validationMaxLength": "{label} en fazla {max} karakter olabilir",
+  "@validationMaxLength": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "validationNotNumber": "{label} sayı olmalı",
+  "@validationNotNumber": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "validationRange": "{label} {min}–{max} arasında olmalı",
+  "@validationRange": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "questDailyOpen": "Günün ilk açılışı",
+  "questDailyQuiz": "Bir bilgi yarışması tamamla",
+  "questDailyEco": "Bir çevre faaliyeti kaydet",
+  "questWeeklyBooks": "İki uygun kitap bitir",
+  "questWeeklyActiveDays": "Beş farklı gün uygulamayı kullan",
+  "questWeeklyEco": "Üç çevre faaliyeti tamamla",
+  "ecoWalk": "Araba yerine yürüyüş",
+  "ecoBike": "Araba yerine bisiklet",
+  "ecoTransit": "Araba yerine toplu taşıma",
+  "ecoRecycle": "Geri dönüşüm",
+  "ecoWater": "Su tasarrufu",
+  "ecoElectricity": "Elektrik tasarrufu",
+  "ecoNoBag": "Tek kullanımlık poşet kullanmama",
+  "transitBus": "Otobüs",
+  "transitMetro": "Metro",
+  "transitTram": "Tramvay",
+  "quizCategoryEnvironment": "Çevre ve Sürdürülebilirlik",
+  "quizCategoryLiterature": "Kitaplar ve Edebiyat",
+  "quizCategoryGeneral": "Genel Kültür",
+  "badgeBookwormTitle": "Kitap Kurdu",
+  "@badgeBookwormTitle": {
+    "description": "Rozet adı (rol adı ile aynı Türkçe sözcük ama ayrı kavram)."
+  },
+  "badgeBookwormDescription": "10 uygun kitap bitir",
+  "badgeNatureFriendTitle": "Doğa Dostu",
+  "@badgeNatureFriendTitle": {
+    "description": "Rozet adı."
+  },
+  "badgeNatureFriendDescription": "20 çevre faaliyeti kaydet",
+  "badgeQuizMasterTitle": "Bilgi Ustası",
+  "badgeQuizMasterDescription": "100 doğru cevap ver",
+  "badgeRecycleHeroTitle": "Geri Dönüşüm Kahramanı",
+  "badgeRecycleHeroDescription": "Atık Avcısı'nda toplam 500 puan",
+  "badgeSteadyReaderTitle": "İstikrarlı Okur",
+  "badgeSteadyReaderDescription": "7 günlük giriş serisi",
+  "claimStatusPending": "Bekliyor",
+  "claimStatusCompleted": "Tamamlandı",
+  "claimStatusRejected": "Reddedildi",
+  "claimStatusCancelled": "İptal edildi",
+  "roleBookworm": "Kitap Kurdu",
+  "@roleBookworm": {
+    "description": "Profil rolü (rozetten ayrı kavram)."
+  },
+  "roleStudent": "Öğrenci",
+  "roleNature": "Doğa Dostu",
+  "@roleNature": {
+    "description": "Profil rolü (rozet adı \"Friend of Nature\" ile karışmasın)."
+  },
+  "roleGeneral": "Genel Kullanıcı",
+  "profileUsernameLabel": "Kullanıcı adı",
+  "profileUsernameHelper": "Arkadaşların seni bu adla bulur",
+  "profileDisplayNameLabel": "Görünen ad",
+  "consentKvkkCheckbox": "KVKK Aydınlatma Metni'ni okudum (zorunlu)",
+  "consentTermsCheckbox": "Kullanım koşullarını okudum ve kabul ediyorum (zorunlu)",
+  "@consentTermsCheckbox": {
+    "description": "T-1 kullanım koşulları"
+  },
+  "legalTermsTitle": "Kullanım Koşulları",
+  "@legalTermsTitle": {
+    "description": "T-1 kullanım koşulları"
+  },
+  "registerTermsRequired": "Devam etmek için kullanım koşullarını kabul etmelisin.",
+  "@registerTermsRequired": {
+    "description": "T-1 kullanım koşulları"
+  },
+  "consentReadText": "Metni oku",
+  "legalNoticeTitle": "Aydınlatma Metni",
+  "@legalNoticeTitle": {
+    "description": "KVKK aydınlatma metni başlığı (metnin kendisi L-Aşama 5'e kadar Türkçe)."
+  },
+  "consentExplicitCheckbox": "Bilgilendirme e-postaları için açık rıza veriyorum (isteğe bağlı)",
+  "legalConsentTitle": "Açık Rıza Metni",
+  "avatarChoiceTitle": "Avatarını Seç",
+  "avatarChoiceOptional": "İsteğe bağlı · dokunup bir avatar seç",
+  "avatarChoiceTapToChange": "Değiştirmek için dokun",
+  "avatarPickerSubtitle": "Seni temsil edecek bir avatar seç. İstersen bu adımı atlayabilirsin.",
+  "registerKvkkRequired": "Devam etmek için aydınlatma metnini okuduğunu onaylamalısın.",
+  "registerPasswordRepeat": "Şifre (tekrar)",
+  "registerPasswordMismatch": "Şifreler eşleşmiyor",
+  "authShowPassword": "Şifreyi göster",
+  "authHidePassword": "Şifreyi gizle",
+  "profileRoleLabel": "Kullanıcı rolü",
+  "profileRoleHelper": "Bu seçim yönetici yetkisi vermez.",
+  "registerCreateAccount": "Hesap Oluştur",
+  "completeProfileKvkkRequired": "Aydınlatma metnini okuduğunu onaylamalısın.",
+  "completeProfileTitle": "Profilini Tamamla",
+  "commonSignOutShort": "Çıkış",
+  "@commonSignOutShort": {
+    "description": "Kısa çıkış butonu (AppBar / onay butonu)."
+  },
+  "completeProfileIntro": "Eko Okur'u kullanmaya başlamak için bir kullanıcı adı seç.",
+  "completeProfileStart": "Başla",
+  "forgotPasswordSent": "Bu adrese kayıtlı bir hesap varsa şifre sıfırlama bağlantısı gönderildi.",
+  "@forgotPasswordSent": {
+    "description": "Hesabın var olup olmadığını SIZDIRMAYAN ortak mesaj."
+  },
+  "forgotPasswordTitle": "Şifre Sıfırlama",
+  "forgotPasswordIntro": "Hesabına kayıtlı e-posta adresini gir. Sana şifreni sıfırlaman için bir bağlantı göndereceğiz.",
+  "forgotPasswordSend": "Bağlantı Gönder",
+  "navHome": "Ana Sayfa",
+  "navBooks": "Kitaplar",
+  "navGame": "Oyun",
+  "navMarket": "Market",
+  "@navMarket": {
+    "description": "XP ile ödül alınan bölümün adı (alt menü ve başlıklar)."
+  },
+  "profileTitle": "Profil",
+  "@profileTitle": {
+    "description": "Profil sekmesi ve ekran başlığı."
+  },
+  "profileEditTooltip": "Profili düzenle",
+  "profileTotalXp": "Toplam XP",
+  "profileBestStreak": "En iyi seri",
+  "commonDaysCount": "{count} gün",
+  "@commonDaysCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileBooksStat": "Kitap",
+  "@profileBooksStat": {
+    "description": "Profildeki kitap sayısı istatistiğinin etiketi."
+  },
+  "profileSectionAccount": "Hesabım",
+  "badgesTitle": "Rozetler",
+  "profileBadgesSubtitle": "{earned}/{total} kazanıldı · paylaş",
+  "@profileBadgesSubtitle": {
+    "placeholders": {
+      "earned": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "friendsTitle": "Arkadaşlar",
+  "profilePendingRequest": "Bekleyen istek var",
+  "ledgerTitle": "XP Hareketleri",
+  "profileSectionAppearance": "Görünüm",
+  "profileSectionPrivacy": "Gizlilik ve Güvenlik",
+  "privacyTitle": "KVKK ve Açık Rıza",
+  "profileChangePassword": "Şifre değiştir",
+  "profilePasswordLinkSent": "Şifre değiştirme bağlantısı {email} adresine gönderildi.",
+  "@profilePasswordLinkSent": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "profileSignOut": "Çıkış yap",
+  "profileSignOutConfirm": "Hesabından çıkış yapılsın mı?",
+  "profileDeleteAccount": "Hesabımı sil",
+  "deleteAccountTitle": "Hesabı sil",
+  "deleteAccountBody": "Bu işlem geri alınamaz. Profilin, kitapların, faaliyetlerin, XP'lerin ve arkadaşlıkların silinir. Bekleyen ödül taleplerin iptal edilir. Onaylamak için şifreni gir.",
+  "deleteAccountConfirm": "Kalıcı olarak sil",
+  "deleteAccountDone": "Hesabın silindi. Eko Okur'u kullandığın için teşekkürler 🌱",
+  "verifyEmailTitle": "E-posta adresin doğrulanmadı",
+  "verifyEmailBody": "Market ödüllerini talep edebilmek için e-postandaki doğrulama bağlantısına tıkla.",
+  "verifyEmailSent": "Doğrulama e-postası gönderildi.",
+  "verifyEmailResend": "Tekrar gönder",
+  "verifyEmailNotYet": "Henüz doğrulanmamış görünüyor.",
+  "verifyEmailDone": "Doğruladım",
+  "ledgerCategoryBook": "Kitap",
+  "@ledgerCategoryBook": {
+    "description": "XP hareketi kategorisi."
+  },
+  "ledgerCategoryEco": "Çevre faaliyeti",
+  "ledgerCategoryQuiz": "Bilgi yarışması",
+  "gameWasteHunterName": "Atık Avcısı",
+  "@gameWasteHunterName": {
+    "description": "Atık ayırma oyununun adı."
+  },
+  "ledgerCategoryQuest": "Görev ödülü",
+  "ledgerRefund": "Ödül iadesi",
+  "ledgerBookRevoked": "Kitap XP'si geri alındı",
+  "@ledgerBookRevoked": {
+    "description": "XP Hareketleri: yönetici sahte/uygunsuz kitabı silip o kitaptan kazanılan XP'yi geri aldı (ledger reason revoke:admin)."
+  },
+  "ledgerEmpty": "Henüz XP hareketi yok",
+  "legalInfoTitle": "Hukuki bilgiler ve destek",
+  "@legalInfoTitle": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoNotice": "KVKK Aydınlatma Metni",
+  "@legalInfoNotice": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoPrivacyPolicy": "Gizlilik politikası",
+  "@legalInfoPrivacyPolicy": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoTerms": "Kullanım koşulları",
+  "@legalInfoTerms": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoDeletion": "Hesap silme",
+  "@legalInfoDeletion": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoSupport": "Destek ve iletişim",
+  "@legalInfoSupport": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoAppeal": "İtiraz başvurusu",
+  "@legalInfoAppeal": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoOfflineHint": "Uygulama içinde, internet olmadan okunabilir",
+  "@legalInfoOfflineHint": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoNotPublished": "Henüz yayımlanmadı",
+  "@legalInfoNotPublished": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoTermsNotActive": "Henüz yürürlükte değil",
+  "@legalInfoTermsNotActive": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoSupportMissing": "Destek iletişim bilgisi henüz yayımlanmadı",
+  "@legalInfoSupportMissing": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoOpensExternally": "Tarayıcıda açılır",
+  "@legalInfoOpensExternally": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoLinkFailed": "Bağlantı açılamadı. Lütfen daha sonra tekrar dene.",
+  "@legalInfoLinkFailed": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoDeletionBody": "• Hesabını Profil > Hesabımı sil adımıyla uygulama içinden kalıcı olarak silebilirsin.\n• Silme işlemi kalıcıdır ve geri alınamaz; silinen hesap, XP, kitaplar ve rozetler geri getirilemez.\n• Bekleyen ödül taleplerin iptal edilir.\n• Bazı sınırlı kayıtlar yasal yükümlülükler nedeniyle kişisel bilgilerinden arındırılarak saklanabilir; ayrıntılar gizlilik politikasında açıklanır.",
+  "@legalInfoDeletionBody": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalInfoAppealBody": "• Bir yönetici işleminin (ör. kitap silme veya ödül talebinin reddi) hatalı olduğunu düşünüyorsan, işlemden itibaren {days} gün içinde destek kanalı üzerinden itiraz edebilirsin.\n• İtirazlara {businessDays} iş günü içinde yanıt vermeyi hedefleriz.\n• Bu süreler kanundan doğan diğer haklarını sınırlamaz.\n• Silinmiş bir hesap itiraz sonucunda da geri getirilemez.",
+  "@legalInfoAppealBody": {
+    "description": "T-8 hukuki bilgiler ve destek",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "businessDays": {
+        "type": "int"
+      }
+    }
+  },
+  "legalInfoAppealSupportPending": "• Destek iletişim bilgisi yayımlandığında bu ekranda yer alacak.",
+  "@legalInfoAppealSupportPending": {
+    "description": "T-8 hukuki bilgiler ve destek"
+  },
+  "legalUpdateTitle": "Hukuki metinler güncellendi",
+  "@legalUpdateTitle": {
+    "description": "T-2 yeniden bilgilendirme"
+  },
+  "legalUpdateIntro": "Aşağıdaki metinlerin yeni sürümü yürürlüğe girdi. Yalnızca değişen metinler gösterilir; her biri ayrı bir işlemdir.",
+  "@legalUpdateIntro": {
+    "description": "T-2 yeniden bilgilendirme"
+  },
+  "legalUpdateNoticeBody": "Kişisel verilerinin işlenmesine ilişkin aydınlatma metni güncellendi (sürüm {version}). Bu bir onay değil, bilgilendirmedir.",
+  "@legalUpdateNoticeBody": {
+    "description": "T-2 yeniden bilgilendirme",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "legalUpdateNoticeCheckbox": "Güncellenen aydınlatma metnini okudum",
+  "@legalUpdateNoticeCheckbox": {
+    "description": "T-2 yeniden bilgilendirme"
+  },
+  "legalUpdateTermsBody": "Kullanım koşulları güncellendi (sürüm {version}).",
+  "@legalUpdateTermsBody": {
+    "description": "T-2 yeniden bilgilendirme",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "legalUpdateConsentBody": "Açık rıza metni güncellendi (sürüm {version}). Daha önce verdiğin rıza yeni metni kapsamaz; yeniden vermek isteğe bağlıdır.",
+  "@legalUpdateConsentBody": {
+    "description": "T-2 yeniden bilgilendirme",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "legalUpdateConsentOptional": "İsteğe bağlı — vermesen de uygulamayı kullanmaya devam edebilirsin.",
+  "@legalUpdateConsentOptional": {
+    "description": "T-2 yeniden bilgilendirme"
+  },
+  "legalUpdateContinue": "Devam et",
+  "@legalUpdateContinue": {
+    "description": "T-2 yeniden bilgilendirme"
+  },
+  "legalUpdateLater": "Daha sonra",
+  "@legalUpdateLater": {
+    "description": "T-2 yeniden bilgilendirme"
+  },
+  "legalUpdateFailed": "Kaydedilemedi, lütfen tekrar dene.",
+  "@legalUpdateFailed": {
+    "description": "T-2 yeniden bilgilendirme"
+  },
+  "legalUpdateRights": "Açık rızanı her zaman Profil > Gizlilik ve Güvenlik bölümünden geri çekebilir, hesabını aynı bölümden silebilirsin.",
+  "@legalUpdateRights": {
+    "description": "T-2 yeniden bilgilendirme"
+  },
+  "legalInfoAppealSupportContact": "• Destek ve itiraz adresi: {email}",
+  "@legalInfoAppealSupportContact": {
+    "description": "T-8 itiraz bilgisinde destek adresi",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "privacyReadNotice": "KVKK Aydınlatma Metni'ni oku",
+  "privacyConsentToggle": "Bilgilendirme e-postaları için açık rıza",
+  "privacyFooter": "Eko Okur konum verini toplamaz ve sunucularımıza göndermez; “Yakınımdaki kütüphaneler” seçeneği Google Haritalar’ı harici olarak açar. Hesabını Profil > Hesabımı sil adımıyla kalıcı olarak silebilirsin.",
+  "@privacyFooter": {
+    "description": "Gizlilik ekranı dipnotu (2026-11-27 güncellendi): uygulama konum toplamaz; kütüphane özelliği Google Haritalar’ı harici açar (library_map_screen.dart). Google’ın kendi veri işleme faaliyetleri hakkında taahhüt içermez."
+  },
+  "themeSystem": "Sistem",
+  "themeLight": "Açık",
+  "themeDark": "Koyu",
+  "avatarUpdated": "Avatarın güncellendi",
+  "profileUpdated": "Profil güncellendi",
+  "editProfileTitle": "Profili Düzenle",
+  "questsTitle": "Görevler",
+  "librariesTitle": "Kütüphaneler",
+  "leaderboardTitle": "Sıralama",
+  "homeTodayQuests": "Bugünün görevleri",
+  "commonSeeAll": "Tümü",
+  "homeWeeklyLeaders": "Bu haftanın liderleri",
+  "homeXpBalance": "XP bakiyen",
+  "homeStreakDays": "{count} gün seri",
+  "@homeStreakDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeStartStreak": "Seri başlat",
+  "homeTotalEarned": "Toplam kazanılan {xp} XP · Günün ilk girişi +5 XP",
+  "@homeTotalEarned": {
+    "placeholders": {
+      "xp": {
+        "type": "String"
+      }
+    }
+  },
+  "homeExploreRewards": "Ödülleri keşfet",
+  "homeWeeklyEmptyTitle": "Bu hafta henüz kimse XP kazanmadı",
+  "homeWeeklyEmptySubtitle": "İlk sen ol!",
+  "booksTitle": "Kitaplarım",
+  "booksFinishedBook": "Bitirdiğim Kitap",
+  "@booksFinishedBook": {
+    "description": "Kitap ekleme butonu ve ekleme ekranı başlığı."
+  },
+  "booksXpInfo": "30–99 sayfa 20 XP · 100–199 sayfa 40 XP · 200+ sayfa 60 XP. Günlük kitap XP sınırı 100. {minPages} sayfadan kısa kitaplar görev ve rozetlere sayılmaz.",
+  "@booksXpInfo": {
+    "placeholders": {
+      "minPages": {
+        "type": "int"
+      }
+    }
+  },
+  "booksLibrarySection": "Kütüphanem",
+  "booksCount": "{count} kitap",
+  "@booksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "booksEmptyTitle": "Henüz kitap eklemedin",
+  "booksEmptySubtitle": "Bitirdiğin bir kitabı ekleyerek XP kazanmaya başla.",
+  "booksAddFirst": "İlk kitabını ekle",
+  "booksStatTotal": "Toplam kitap",
+  "booksStatEligible": "Uygun kitap",
+  "booksDeleteTitle": "Kitabı sil",
+  "commonDelete": "Sil",
+  "booksDeleted": "Kitap silindi.",
+  "booksAuthorPages": "{author} · {pages} sayfa",
+  "@booksAuthorPages": {
+    "description": "author = kullanıcının girdiği yazar adı (çevrilmez).",
+    "placeholders": {
+      "author": {
+        "type": "String"
+      },
+      "pages": {
+        "type": "int"
+      }
+    }
+  },
+  "commonEdit": "Düzenle",
+  "booksDuplicatePill": "Daha önce eklenmiş · XP yok",
+  "booksActionsTooltip": "Kitap işlemleri",
+  "bookUpdated": "Kitap güncellendi. XP durumun değişmedi.",
+  "bookEditTitle": "Kitabı Düzenle",
+  "bookEditNote": "Düzenleme XP kazandırmaz; daha önce kazandığın XP korunur.",
+  "bookAddNote": "Yalnızca bitirdiğin kitapları ekle. Kitabın yönetici onayından sonra listene işlenir ve XP kazandırır.",
+  "bookTitleLabel": "Kitap adı",
+  "bookAuthorLabel": "Yazar adı",
+  "bookPagesLabel": "Toplam sayfa sayısı",
+  "bookPagesEditHelper": "Sayfa sayısını değiştirmek XP'yi etkilemez",
+  "bookPagesXpHelper": "Onaylanırsa en fazla {xp} XP kazandırır",
+  "@bookPagesXpHelper": {
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
+  "bookPagesValidationLabel": "Sayfa sayısı",
+  "bookReviewLabel": "Değerlendirmen",
+  "bookReviewMinHelper": "En az {min} karakter ({left} kaldı)",
+  "@bookReviewMinHelper": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "left": {
+        "type": "int"
+      }
+    }
+  },
+  "bookReviewGreat": "Harika!",
+  "bookReviewValidationLabel": "Değerlendirme",
+  "bookSaveChanges": "Değişiklikleri Kaydet",
+  "bookAddButton": "Kitabı Ekle",
+  "ecoScreenTitle": "Çevre Etkim",
+  "ecoTabToday": "Bugün",
+  "ecoTabHistory": "Geçmiş",
+  "ecoLogSection": "Faaliyet kaydet",
+  "ecoLogSubtitle": "Her türden günde bir kez · bugün {done}/{total} tamamlandı",
+  "@ecoLogSubtitle": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ecoDailyCapNote": "Günlük çevre XP sınırı 100. Kaydettiğin faaliyetleri gerçekten yapmış olman beklenir.",
+  "ecoEstimatedContribution": "Tahmini katkın",
+  "ecoCo2Saved": "CO₂e tasarruf",
+  "ecoActivitiesMetric": "çevre faaliyeti",
+  "@ecoActivitiesMetric": {
+    "description": "Sayının altında görünen etiket (sayı ayrı gösterilir)."
+  },
+  "ecoHowCalculated": "Nasıl hesaplanıyor?",
+  "ecoMethodTitle": "Hesaplama yöntemi",
+  "ecoMethodBody": "Tasarruf = (ortalama araba emisyonu − seçilen ulaşımın emisyonu) × mesafe.\n\nKullanılan katsayılar (kg CO₂e / km): araba {car}, otobüs {bus}, metro {metro}, tramvay {tram}, yürüyüş/bisiklet 0.\n\nKaynak: {source}\n\nBu değerler gerçek ölçüm değil, ortalama katsayılara dayalı TAHMİNLERDİR. Geri dönüşüm, su ve elektrik tasarrufu için güvenilir bir kişisel tahmin üretilemediğinden karbon değeri gösterilmez.",
+  "@ecoMethodBody": {
+    "description": "Katsayılar ve kaynak Firestore config/emissionFactors'tan gelir (değerler çevrilmez).",
+    "placeholders": {
+      "car": {
+        "type": "String"
+      },
+      "bus": {
+        "type": "String"
+      },
+      "metro": {
+        "type": "String"
+      },
+      "tram": {
+        "type": "String"
+      },
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "commonOk": "Tamam",
+  "ecoDoneToday": "Bugün yapıldı",
+  "ecoLogResultWithCo2": "+{xp} XP · tahmini {co2} kg CO₂e tasarruf",
+  "@ecoLogResultWithCo2": {
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      },
+      "co2": {
+        "type": "String"
+      }
+    }
+  },
+  "ecoDistance": "Mesafe",
+  "ecoTransitType": "Toplu taşıma türü",
+  "ecoConfirmQuestion": "Bu faaliyeti bugün gerçekten yaptığını onaylıyor musun?",
+  "ecoSaveWithXp": "Kaydet · +{xp} XP",
+  "@ecoSaveWithXp": {
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
+  "ecoHistoryEmptyTitle": "Henüz faaliyet kaydetmedin",
+  "ecoHistoryEmptySubtitle": "Bugün sekmesinden ilk çevre faaliyetini kaydedebilirsin.",
+  "questsIntro": "Görevler otomatik takip edilir. Günlük görevler gece yarısı, haftalık görevler pazartesi gece yarısı (Türkiye saati) yenilenir. Görev XP'leri günlük kategori sınırlarından bağımsızdır.",
+  "questsDaily": "Günlük",
+  "questsWeekly": "Haftalık",
+  "questsDailyCaps": "Bugünkü XP Sınırların",
+  "capEco": "Çevre",
+  "capQuiz": "Yarışma",
+  "capGame": "Oyun",
+  "@capGame": {
+    "description": "Günlük XP sınırı satırı (tekil; alt menüdeki \"Games\" ile karışmasın)."
+  },
+  "badgesCollection": "Rozet koleksiyonun",
+  "badgesIntro": "Rozetler XP vermez; geçerli etkinliklerin, günlük XP sınırın dolsa bile ilerlemeye sayılır. Kazandığın rozeti paylaşım kartıyla paylaşabilirsin.",
+  "badgeEarned": "Kazanıldı",
+  "commonShare": "Paylaş",
+  "badgeProgressLabel": "İlerleme",
+  "badgeLockedHint": "Bu rozeti kazandığında burada paylaşım kartın hazırlanacak.",
+  "badgeShareCardTitle": "Paylaşım kartın",
+  "shareOrSavePng": "Paylaş veya PNG kaydet",
+  "badgeNoDateNote": "Bu rozet, kazanılma tarihi kaydı eklenmeden önce kazanıldığı için kartta tarih gösterilmez.",
+  "libraryMapsQuery": "kütüphaneler yakınımda",
+  "@libraryMapsQuery": {
+    "description": "Google Maps'e gönderilen arama sorgusu (kullanıcıya görünmez ama dile göre olmalı)."
+  },
+  "libraryMapsOpenError": "Google Maps açılamadı.",
+  "libraryNearbyTitle": "Yakınımdaki kütüphaneler",
+  "libraryNearbySubtitle": "Bulunduğun bölgedeki kütüphaneleri Google Maps üzerinden keşfet.",
+  "libraryFindButton": "Google Maps'te Kütüphaneleri Bul",
+  "libraryInfo": "Google Maps açıldığında, yüklüyse harita uygulamasında, değilse tarayıcında yakındaki kütüphaneleri görürsün. Adresleri, çalışma saatlerini ve yol tarifini doğrudan Google Maps üzerinden inceleyebilirsin. Eko Okur bu arama için konum izni istemez ve hiçbir konum bilgisi kaydetmez.",
+  "marketTabRewards": "Ödüller",
+  "marketTabOrders": "Siparişlerim",
+  "marketVerifyEmailBanner": "Ödül talep edebilmek için e-posta adresini doğrulamalısın (Profil sekmesi).",
+  "marketRewardsSubtitle": "Talep anında XP düşer; reddedilirse otomatik iade edilir.",
+  "marketNoRewards": "Şu anda aktif ödül yok",
+  "marketSpendableBalance": "Harcanabilir bakiye",
+  "marketTotalEarned": "Toplam kazanılan: {xp} XP · Harcamalar sıralamanı etkilemez",
+  "@marketTotalEarned": {
+    "placeholders": {
+      "xp": {
+        "type": "String"
+      }
+    }
+  },
+  "marketRewardFallbackName": "Ödül",
+  "marketRedeemConfirm": "{xp} XP bakiyenden hemen düşülecek ve siparişin \"Beklemede\" olarak oluşturulacak. Talep reddedilirse XP otomatik iade edilir.",
+  "@marketRedeemConfirm": {
+    "placeholders": {
+      "xp": {
+        "type": "String"
+      }
+    }
+  },
+  "marketBagDeliveryNote": "Teslimat için hesabındaki e-posta adresinden seninle iletişime geçilecek.",
+  "marketClaimButton": "Talep Et",
+  "marketOrderReceived": "Siparişin alındı!",
+  "marketRemainingBalance": "Kalan bakiye: {xp} XP.",
+  "@marketRemainingBalance": {
+    "placeholders": {
+      "xp": {
+        "type": "String"
+      }
+    }
+  },
+  "marketTrackOrders": "Durumunu \"Siparişlerim\"den takip edebilirsin.",
+  "marketClaimSuccessTitle": "Talebin başarıyla alındı!",
+  "@marketClaimSuccessTitle": {
+    "description": "Başarılı ödül talebinden sonra açılan bilgilendirme penceresinin başlığı (tüm ödül türleri)."
+  },
+  "marketClaimSuccessBody": "1-3 iş günü içerisinde e-posta yoluyla seninle iletişime geçeceğiz. Lütfen bu süre içerisinde e-posta kutunu ve spam klasörünü kontrol et.",
+  "marketVerifyEmailFirst": "Önce e-postanı doğrula",
+  "@marketVerifyEmailFirst": {
+    "description": "E-posta doğrulanmamışken ödül kartındaki (pasif) talep butonu."
+  },
+  "marketOutOfStock": "Stokta yok",
+  "marketStock": "Stok: {count}",
+  "@marketStock": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "marketXpNeeded": "{xp} XP daha kazanman gerekiyor",
+  "@marketXpNeeded": {
+    "placeholders": {
+      "xp": {
+        "type": "String"
+      }
+    }
+  },
+  "marketNotEnoughXp": "Yetersiz XP",
+  "marketNoOrdersTitle": "Henüz siparişin yok",
+  "marketNoOrdersSubtitle": "Ödüller sekmesinden XP'lerinle bir ödül talep edebilirsin.",
+  "claimStatusAwaiting": "Beklemede",
+  "@claimStatusAwaiting": {
+    "description": "Sipariş kartındaki durum rozeti (mevcut Türkçe \"Beklemede\" korunur; sabit listede \"Bekliyor\")."
+  },
+  "claimRefunded": "XP bakiyene iade edildi.",
+  "claimRejectedNote": "Talep reddedildi.",
+  "claimUnderReview": "Talebin yönetici tarafından inceleniyor.",
+  "claimAdminNote": "Yönetici notu: {note}",
+  "@claimAdminNote": {
+    "description": "note = yöneticinin yazdığı serbest metin (çevrilmez).",
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "claimShareMine": "Talebimi paylaş",
+  "claimShareContribution": "Katkımı paylaş",
+  "gameArenaTitle": "Oyun Alanı",
+  "quizTitle": "Bilgi Yarışması",
+  "gameWasteIntro": "60 saniye boyunca düşen atıkları doğru geri dönüşüm kutusuna sürükle. Her doğru atık +5 puan. Puanların XP'ye dönüşür (oyun başına en fazla 40 XP, günlük oyun XP sınırı 100).",
+  "gameStart": "Oyunu Başlat",
+  "quizIntro": "Her yarışma 10 soru. Doğru cevap +5 XP. Günlük yarışma XP sınırı 100. Bir yarışma tamamlamak günlük görevi de tamamlar (+10 XP).",
+  "gameTooFast": "Çok hızlı! ✋",
+  "gameWrongBin": "{item} → yanlış kutu ❌",
+  "@gameWrongBin": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "gameLeaveTitle": "Oyundan çık?",
+  "gameLeaveBody": "Oyun yarıda kalırsa puan ve XP kaydedilmez.",
+  "gameLeaveConfirm": "Çık",
+  "commonPleaseWait": "Lütfen bekle...",
+  "gameEnded": "Oyun sonlandırıldı.",
+  "commonGoBack": "Geri Dön",
+  "unitSeconds": "{value} sn",
+  "@unitSeconds": {
+    "description": "Saniye birimi (oyun ve düello süresi).",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "gameScore": "Puan: {points}",
+  "@gameScore": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "gameDragHint": "Atıkları doğru kutuya sürükle!",
+  "gameNotVerifiedTitle": "Oyun doğrulanamadı",
+  "gameOverTitle": "Oyun bitti!",
+  "gameRejectedBody": "Oyun verisi sunucu doğrulamasından geçemedi (süre veya hareket uyumsuzluğu). Bu oyundan XP verilmedi.",
+  "gameCorrectWaste": "Doğru atık",
+  "gameWrongWaste": "Yanlış atık",
+  "gameScoreLabel": "Oyun puanı",
+  "gameXpEarned": "Kazanılan XP",
+  "gameCapReached": "Günlük oyun XP sınırına ulaştın; puanların rozet ilerlemene yine de sayıldı.",
+  "gamePlayAgain": "Tekrar Oyna",
+  "gameBackToArena": "Oyun Alanına Dön",
+  "wasteItemPetBottle": "Pet şişe",
+  "wasteItemCan": "Metal kutu",
+  "wasteItemYogurtCup": "Yoğurt kabı",
+  "wasteItemDetergent": "Deterjan şişesi",
+  "wasteItemNewspaper": "Gazete",
+  "wasteItemCardboard": "Karton kutu",
+  "wasteItemNotebook": "Defter",
+  "wasteItemPaperBag": "Kâğıt torba",
+  "wasteItemGlassBottle": "Cam şişe",
+  "wasteItemJar": "Kavanoz",
+  "wasteItemPerfume": "Parfüm şişesi",
+  "wasteItemApple": "Elma kabuğu",
+  "wasteItemBanana": "Muz kabuğu",
+  "wasteItemLeaf": "Kuru yaprak",
+  "wasteItemEggShell": "Yumurta kabuğu",
+  "wasteItemBread": "Bayat ekmek",
+  "binPlastic": "Plastik\nMetal",
+  "binPaper": "Kâğıt",
+  "binGlass": "Cam",
+  "binOrganic": "Organik",
+  "quizExpired": "Yarışma süresi (30 dk) doldu. Lütfen yeni bir yarışma başlat.",
+  "quizStartFailed": "Yarışma başlatılamadı",
+  "quizQuestionProgress": "Soru {current}/{total}",
+  "@quizQuestionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quizXpPerCorrect": "+5 XP / doğru",
+  "commonBack": "Geri",
+  "quizSubmitting": "Gönderiliyor...",
+  "quizFinish": "Bitir",
+  "quizNext": "Sonraki",
+  "quizCorrectCount": "{correct}/{total} doğru",
+  "@quizCorrectCount": {
+    "placeholders": {
+      "correct": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "quizCapReached": "Günlük yarışma XP sınırına ulaştın.",
+  "quizAnswerKey": "Cevap Anahtarı",
+  "quizCorrectAnswer": "Doğru cevap: {answer}",
+  "@quizCorrectAnswer": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "quizYourAnswer": "Senin cevabın: {answer}",
+  "@quizYourAnswer": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "quizNew": "Yeni Yarışma",
+  "friendsTabMine": "Arkadaşlarım",
+  "friendsTabRequests": "İstekler",
+  "friendsTabRequestsCount": "İstekler ({count})",
+  "@friendsTabRequestsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "friendsTabSearch": "Ara",
+  "friendsTabDuels": "Düellolar",
+  "friendsEmptyTitle": "Henüz arkadaşın yok",
+  "friendsEmptySubtitle": "\"Ara\" sekmesinden kullanıcı adıyla arkadaş ekle.",
+  "friendRemoveTitle": "Arkadaşlıktan çıkar",
+  "friendRemoveBody": "@{username} arkadaş listenden çıkarılsın mı?",
+  "@friendRemoveBody": {
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    }
+  },
+  "friendRemoveConfirm": "Çıkar",
+  "friendRemoved": "Arkadaşlıktan çıkarıldı",
+  "friendsIncoming": "Gelen istekler",
+  "friendsNoPending": "Bekleyen istek yok.",
+  "friendReject": "Reddet",
+  "friendAccept": "Kabul et",
+  "friendRequestRejected": "İstek reddedildi",
+  "friendNowFriends": "Artık arkadaşsınız! 🎉",
+  "friendsOutgoing": "Gönderdiğim istekler",
+  "friendOutgoingPending": "@{username} · bekliyor",
+  "@friendOutgoingPending": {
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    }
+  },
+  "friendRequestWithdrawn": "İstek geri çekildi",
+  "friendWithdraw": "Geri çek",
+  "friendSearchLabel": "Kullanıcı adı ara",
+  "friendRequestSent": "İstek gönderildi",
+  "friendAdd": "Ekle",
+  "friendNotFound": "Kullanıcı bulunamadı",
+  "leaderboardScreenTitle": "Liderlik Tablosu",
+  "leaderYouSuffix": "{name} (sen)",
+  "@leaderYouSuffix": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "leaderShareTooltip": "Dereceni paylaş",
+  "leaderShareNotTop3": "Sıralama güncellendi: şu an {rank}. sıradasın. Paylaşım kartı yalnızca ilk 3 için oluşturulur.",
+  "@leaderShareNotTop3": {
+    "placeholders": {
+      "rank": {
+        "type": "int"
+      }
+    }
+  },
+  "leaderShareVerifyFailed": "Güncel sıran şu an doğrulanamadı. Lütfen biraz sonra tekrar dene.",
+  "leaderScopeEveryone": "Genel",
+  "@leaderScopeEveryone": {
+    "description": "Liderlik kapsamı (arkadaşlar değil, tüm kullanıcılar)."
+  },
+  "leaderAllTime": "Tüm Zamanlar",
+  "leaderWeeklyNote": "Bu hafta ({week}) kazanılan XP. Pazartesi gece yarısı sıfırlanır.",
+  "@leaderWeeklyNote": {
+    "placeholders": {
+      "week": {
+        "type": "String"
+      }
+    }
+  },
+  "leaderAllTimeNote": "Toplam kazanılan XP. Market harcamaları sıralamayı etkilemez.",
+  "leaderEmpty": "Henüz sıralama yok",
+  "leaderFriendsEmptySubtitle": "Arkadaşlar ekranından kullanıcı adıyla arkadaş ekleyebilirsin.",
+  "duelFilterActive": "Aktif",
+  "duelFilterCompleted": "Tamamlanan",
+  "duelFilterCancelled": "İptal Edilen",
+  "duelFilterExpired": "Süresi Dolan",
+  "duelStatWins": "Galibiyet",
+  "duelStatLosses": "Mağlubiyet",
+  "duelStatDraws": "Beraberlik",
+  "duelStartNew": "Yeni Düello Başlat",
+  "duelEmptyActiveTitle": "Henüz aktif düellon yok",
+  "duelEmptyActiveSubtitle": "Bir arkadaşını bilgi yarışmasına davet et.",
+  "duelEmptyCompleted": "Tamamlanan düello yok",
+  "duelEmptyCancelled": "İptal Edilen düello yok",
+  "duelEmptyExpired": "Süresi Dolan düello yok",
+  "duelYouWon": "Kazandın",
+  "duelYouLost": "Kaybettin",
+  "duelDraw": "Berabere",
+  "duelExpired": "Süresi doldu",
+  "duelWaitingOpponent": "Rakip bekleniyor",
+  "duelInProgress": "Devam ediyor",
+  "duelAwaitingReply": "Yanıt bekleniyor",
+  "duelYourTurn": "Seni bekliyor",
+  "duelCancelAction": "İptal et",
+  "duelCancelTitle": "Düelloyu iptal et",
+  "duelCancelBody": "Bu düello daveti geri çekilsin mi?",
+  "duelCancelled": "Düello iptal edildi",
+  "duelCannotCancel": "Rakip artık başladığı için iptal edilemiyor",
+  "duelSyncing": "İlerleme senkronize ediliyor...",
+  "duelTitle": "Düello",
+  "duelOpenFailed": "Düello açılamadı",
+  "duelLateJoinWarning": "Düellonun 24 saatlik süresi dolmak üzere: normal 150 sn yerine sadece {seconds} sn'n var.",
+  "@duelLateJoinWarning": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "duelRetry": "Tekrar Dene",
+  "duelOpponentFallback": "Rakip",
+  "deletedUserName": "Silinmiş kullanıcı",
+  "@deletedUserName": {
+    "description": "Hesabını silmiş düello rakibinin adı yerine gösterilir (kart: opponentDeleted)."
+  },
+  "duelExpiredTitle": "Düellonun 24 saatlik süresi doldu",
+  "duelExpiredSubtitle": "Bu düello sonuçlanmadı; istatistiklerine eklenmedi.",
+  "duelMyScoreCorrect": "{score}/10 doğru",
+  "@duelMyScoreCorrect": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "duelWaitingResult": "{name} tamamlayınca sonuç burada görünecek.",
+  "@duelWaitingResult": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "duelContinueTitle": "Düelloya devam et",
+  "duelStartTitle": "Düelloyu başlat",
+  "duelContinueButton": "Devam Et",
+  "duelResultWin": "Kazandın! 🎉",
+  "duelYouLabel": "Sen",
+  "duelNewTitle": "Yeni Düello",
+  "duelPickFriend": "Arkadaş seç",
+  "duelNoFriendsTitle": "Düello göndermek için önce bir arkadaşın olmalı",
+  "duelNoFriendsSubtitle": "Arkadaşlarım sekmesinden kullanıcı adıyla arkadaş ekle.",
+  "duelPickCategory": "Kategori seç",
+  "duelPickCategorySubtitle": "İkiniz de aynı 10 soruyu çözeceksiniz.",
+  "duelSend": "Düello Gönder",
+  "duelSendTo": "{name}'e Düello Gönder",
+  "@duelSendTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "shareEyebrowNewBadge": "YENİ ROZET",
+  "shareBadgeHeadline": "{badge} rozetini kazandım!",
+  "@shareBadgeHeadline": {
+    "placeholders": {
+      "badge": {
+        "type": "String"
+      }
+    }
+  },
+  "shareBadgeMsgBookworm": "On uygun kitabı bitirdim. Her sayfa yeni bir dünya, her kitap yeni bir adım.",
+  "shareBadgeMsgNatureFriend": "Yirmi çevre faaliyetiyle doğa için küçük ama gerçek adımlar attım.",
+  "shareBadgeMsgQuizMaster": "Bilgi yarışmalarında yüz doğru cevaba ulaştım.",
+  "shareBadgeMsgRecycleHero": "Atık Avcısı'nda 500 puana ulaşıp atıkları doğru ayrıştırdım.",
+  "shareBadgeMsgSteadyReader": "Yedi gün üst üste okuma alışkanlığımı sürdürdüm.",
+  "shareBadgeText": "Eko Okur'da \"{badge}\" rozetini kazandım! {emoji} #EkoOkur",
+  "@shareBadgeText": {
+    "placeholders": {
+      "badge": {
+        "type": "String"
+      },
+      "emoji": {
+        "type": "String"
+      }
+    }
+  },
+  "shareRewardStatusPending": "Ödül talebimi oluşturdum",
+  "shareRewardPendingTree": "Doğaya bir fidan kazandırmak için ilk adımı attım!",
+  "shareRewardPendingBag": "Plastiğe hayır demek için ilk adımı attım!",
+  "shareRewardPendingPet": "Sokak dostlarımız için ilk adımı attım!",
+  "shareRewardPendingOther": "Çevre için ilk adımı attım!",
+  "shareRewardMessagePending": "Okuyarak ve çevre faaliyetleriyle kazandığım XP ile \"{reward}\" ödülü için talep oluşturdum. Talebim değerlendiriliyor.",
+  "@shareRewardMessagePending": {
+    "placeholders": {
+      "reward": {
+        "type": "String"
+      }
+    }
+  },
+  "shareRewardStatusCompleted": "Ödüle katkı sağladım",
+  "shareRewardCompletedTree": "Bir fidanın toprakla buluşmasına katkı sağladım!",
+  "shareRewardCompletedBag": "Plastik yerine bez çantayı seçtim!",
+  "shareRewardCompletedPet": "Sokak dostlarımızın mamasına katkı sağladım!",
+  "shareRewardCompletedOther": "Bir iyilik ödülüne katkı sağladım!",
+  "shareRewardMessageCompleted": "Eko Okur'da kazandığım XP ile \"{reward}\" ödülüne katkı sağladım. Okumak doğaya da iyi geliyor.",
+  "@shareRewardMessageCompleted": {
+    "placeholders": {
+      "reward": {
+        "type": "String"
+      }
+    }
+  },
+  "shareEyebrowRewardClaim": "ÖDÜL TALEBİ",
+  "shareEyebrowContribution": "KATKI",
+  "shareRewardTextPending": "{headline} \"{reward}\" için ödül talebimi oluşturdum. #EkoOkur",
+  "@shareRewardTextPending": {
+    "placeholders": {
+      "headline": {
+        "type": "String"
+      },
+      "reward": {
+        "type": "String"
+      }
+    }
+  },
+  "shareLeaderHeadline1": "Liderlik tablosunda zirvedeyim!",
+  "shareLeaderHeadline2": "Liderlik tablosunda 2. sıradayım!",
+  "shareLeaderHeadline3": "Liderlik tablosunda 3. sıradayım!",
+  "shareLeaderMessage": "Eko Okur'da {period} {scope} sıralamasında {xp} XP ile {rank}. sıradayım. Okumak ve doğaya iyi gelmek bir arada!",
+  "@shareLeaderMessage": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      },
+      "scope": {
+        "type": "String"
+      },
+      "xp": {
+        "type": "String"
+      },
+      "rank": {
+        "type": "int"
+      }
+    }
+  },
+  "shareLeaderStatus": "{rank}. SIRA",
+  "@shareLeaderStatus": {
+    "placeholders": {
+      "rank": {
+        "type": "int"
+      }
+    }
+  },
+  "shareLeaderText": "{headline} Eko Okur {period} {scope} sıralamasında {rank}. sıradayım! #EkoOkur",
+  "@shareLeaderText": {
+    "placeholders": {
+      "headline": {
+        "type": "String"
+      },
+      "period": {
+        "type": "String"
+      },
+      "scope": {
+        "type": "String"
+      },
+      "rank": {
+        "type": "int"
+      }
+    }
+  },
+  "shareSheetTitle": "Paylaşım kartı",
+  "shareSheetHintWeb": "Tarayıcın destekliyorsa paylaşım menüsü açılır; desteklemiyorsa görsel indirilir.",
+  "shareSheetHintDevice": "Görsel cihazında oluşturulur. Instagram, WhatsApp ve diğer uygulamalarla paylaşabilirsin.",
+  "shareSavePng": "PNG Kaydet",
+  "shareDone": "Paylaşıldı. Teşekkürler!",
+  "shareUnsupportedDownloaded": "Paylaşım desteklenmiyor; görsel indirildi.",
+  "shareImageFailed": "Görsel hazırlanamadı.",
+  "shareGalleryPermissionDenied": "Galeriye kaydetme izni verilmedi. Ayarlardan izin verebilirsin.",
+  "shareSavedToGallery": "Görsel galerine kaydedildi.",
+  "shareSaveFailed": "Görsel kaydedilemedi. Lütfen tekrar deneyin.",
+  "@shareSaveFailed": {
+    "description": "Paylaşım kartı galeriye kaydedilemediğinde (veya web'de indirilemediğinde). Teknik ayrıntı İÇERMEZ."
+  },
+  "sharePngDownloaded": "PNG indirildi ({fileName}).",
+  "@sharePngDownloaded": {
+    "placeholders": {
+      "fileName": {
+        "type": "String"
+      }
+    }
+  },
+  "srvErrUnauthenticated": "Bu işlem için giriş yapmalısın.",
+  "@srvErrUnauthenticated": {
+    "description": "Sunucu hata sebebi: unauthenticated"
+  },
+  "srvErrClosedTestOnly": "Eko Okur şu anda kapalı testte. Bu hesap test katılımcısı olarak tanımlanmamış.",
+  "@srvErrClosedTestOnly": {
+    "description": "Sunucu hata sebebi: closedTestOnly (kapalı test; hesapta tester yetkisi yok)"
+  },
+  "authErrorSignupClosed": "Yeni hesap kaydı şu anda kapalı. Eko Okur kapalı testte.",
+  "@authErrorSignupClosed": {
+    "description": "Firebase Auth'ta herkese açık kayıt kapalıyken (admin-restricted-operation / operation-not-allowed)"
+  },
+  "srvErrInvalidRequest": "Geçersiz istek.",
+  "@srvErrInvalidRequest": {
+    "description": "Sunucu hata sebebi: invalidRequest"
+  },
+  "srvErrInvalidRequestId": "Geçersiz istek kimliği.",
+  "@srvErrInvalidRequestId": {
+    "description": "Sunucu hata sebebi: invalidRequestId"
+  },
+  "srvErrRequestIdConflict": "Bu istek kimliği başka bir işlem için zaten kullanılmış. Lütfen tekrar deneyin.",
+  "@srvErrRequestIdConflict": {
+    "description": "Sunucu hata sebebi: requestIdConflict"
+  },
+  "srvErrFieldRequired": "{field} gerekli.",
+  "@srvErrFieldRequired": {
+    "description": "Sunucu hata sebebi: fieldRequired",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "srvErrFieldTooShort": "{field} en az {min} karakter olmalı.",
+  "@srvErrFieldTooShort": {
+    "description": "Sunucu hata sebebi: fieldTooShort",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      },
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "srvErrFieldTooLong": "{field} en fazla {max} karakter olabilir.",
+  "@srvErrFieldTooLong": {
+    "description": "Sunucu hata sebebi: fieldTooLong",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "srvErrFieldNotInteger": "{field} tam sayı olmalı.",
+  "@srvErrFieldNotInteger": {
+    "description": "Sunucu hata sebebi: fieldNotInteger",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "srvErrFieldNotNumber": "{field} sayı olmalı.",
+  "@srvErrFieldNotNumber": {
+    "description": "Sunucu hata sebebi: fieldNotNumber",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "srvErrFieldOutOfRange": "{field} {min}–{max} arasında olmalı.",
+  "@srvErrFieldOutOfRange": {
+    "description": "Sunucu hata sebebi: fieldOutOfRange",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      },
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "srvErrFieldInvalid": "{field} geçersiz.",
+  "@srvErrFieldInvalid": {
+    "description": "Sunucu hata sebebi: fieldInvalid",
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "srvErrUsernameFormat": "Kullanıcı adı 3–20 karakter; yalnızca küçük harf, rakam ve _ içerebilir.",
+  "@srvErrUsernameFormat": {
+    "description": "Sunucu hata sebebi: usernameFormat"
+  },
+  "srvErrInvalidAvatar": "Geçersiz avatar.",
+  "@srvErrInvalidAvatar": {
+    "description": "Sunucu hata sebebi: invalidAvatar"
+  },
+  "srvErrConsentRequired": "KVKK aydınlatma metnini okuduğunu onaylamalısın.",
+  "@srvErrConsentRequired": {
+    "description": "Sunucu hata sebebi: consentRequired"
+  },
+  "srvErrTermsRequired": "Devam etmek için kullanım koşullarını kabul etmelisin.",
+  "@srvErrTermsRequired": {
+    "description": "Sunucu hata sebebi: termsRequired"
+  },
+  "srvErrLegalVersionOutdated": "Hukuki metinler güncellendi. Lütfen uygulamayı yenileyip güncel metinleri okuyarak tekrar dene.",
+  "@srvErrLegalVersionOutdated": {
+    "description": "Sunucu hata sebebi: legalVersionOutdated"
+  },
+  "srvErrInvalidUserRole": "Geçersiz kullanıcı rolü.",
+  "@srvErrInvalidUserRole": {
+    "description": "Sunucu hata sebebi: invalidUserRole"
+  },
+  "srvErrProfileExists": "Profil zaten oluşturulmuş.",
+  "@srvErrProfileExists": {
+    "description": "Sunucu hata sebebi: profileExists"
+  },
+  "srvErrUsernameTaken": "Bu kullanıcı adı alınmış.",
+  "@srvErrUsernameTaken": {
+    "description": "Sunucu hata sebebi: usernameTaken"
+  },
+  "srvErrProfileNotFound": "Profil bulunamadı.",
+  "@srvErrProfileNotFound": {
+    "description": "Sunucu hata sebebi: profileNotFound"
+  },
+  "srvErrProfileIncomplete": "Profil bulunamadı. Lütfen kaydı tamamla.",
+  "@srvErrProfileIncomplete": {
+    "description": "Sunucu hata sebebi: profileIncomplete"
+  },
+  "srvErrReauthRequired": "Güvenlik için şifreni yeniden girip tekrar dene.",
+  "@srvErrReauthRequired": {
+    "description": "Sunucu hata sebebi: reauthRequired"
+  },
+  "srvErrInsufficientXp": "Yetersiz XP bakiyesi.",
+  "@srvErrInsufficientXp": {
+    "description": "Sunucu hata sebebi: insufficientXp"
+  },
+  "srvErrDailyBookLimit": "Bir günde en fazla {limit} kitap ekleyebilirsin.",
+  "@srvErrDailyBookLimit": {
+    "description": "Sunucu hata sebebi: dailyBookLimit",
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "srvErrInvalidBookId": "Geçersiz kitap kimliği.",
+  "@srvErrInvalidBookId": {
+    "description": "Sunucu hata sebebi: invalidBookId"
+  },
+  "srvErrBookNotFound": "Kitap bulunamadı.",
+  "@srvErrBookNotFound": {
+    "description": "Sunucu hata sebebi: bookNotFound"
+  },
+  "srvErrEcoAlreadyLoggedToday": "Bu faaliyeti bugün zaten kaydettin. Yarın tekrar kaydedebilirsin.",
+  "@srvErrEcoAlreadyLoggedToday": {
+    "description": "Sunucu hata sebebi: ecoAlreadyLoggedToday"
+  },
+  "srvErrFriendUserNotFound": "Bu kullanıcı adıyla bir kullanıcı bulunamadı.",
+  "@srvErrFriendUserNotFound": {
+    "description": "Sunucu hata sebebi: friendUserNotFound"
+  },
+  "srvErrFriendSelf": "Kendine arkadaşlık isteği gönderemezsin.",
+  "@srvErrFriendSelf": {
+    "description": "Sunucu hata sebebi: friendSelf"
+  },
+  "srvErrFriendAlready": "Zaten arkadaşsınız.",
+  "@srvErrFriendAlready": {
+    "description": "Sunucu hata sebebi: friendAlready"
+  },
+  "srvErrFriendRequestAlreadySent": "Bu kullanıcıya zaten istek gönderdin.",
+  "@srvErrFriendRequestAlreadySent": {
+    "description": "Sunucu hata sebebi: friendRequestAlreadySent"
+  },
+  "srvErrFriendTooManyPending": "Çok fazla bekleyen isteğin var.",
+  "@srvErrFriendTooManyPending": {
+    "description": "Sunucu hata sebebi: friendTooManyPending"
+  },
+  "srvErrFriendRequestNotFound": "İstek bulunamadı.",
+  "@srvErrFriendRequestNotFound": {
+    "description": "Sunucu hata sebebi: friendRequestNotFound"
+  },
+  "srvErrFriendCannotRespond": "Bu isteği yanıtlayamazsın.",
+  "@srvErrFriendCannotRespond": {
+    "description": "Sunucu hata sebebi: friendCannotRespond"
+  },
+  "srvErrFriendRequestAnswered": "İstek zaten yanıtlanmış.",
+  "@srvErrFriendRequestAnswered": {
+    "description": "Sunucu hata sebebi: friendRequestAnswered"
+  },
+  "srvErrFriendLimitReached": "Arkadaş sınırına ulaştın.",
+  "@srvErrFriendLimitReached": {
+    "description": "Sunucu hata sebebi: friendLimitReached"
+  },
+  "srvErrDuelNotFound": "Düello bulunamadı.",
+  "@srvErrDuelNotFound": {
+    "description": "Sunucu hata sebebi: duelNotFound"
+  },
+  "srvErrDuelSelf": "Kendine düello gönderemezsin.",
+  "@srvErrDuelSelf": {
+    "description": "Sunucu hata sebebi: duelSelf"
+  },
+  "srvErrDuelFriendsOnly": "Sadece arkadaşlarına düello gönderebilirsin.",
+  "@srvErrDuelFriendsOnly": {
+    "description": "Sunucu hata sebebi: duelFriendsOnly"
+  },
+  "srvErrDuelNotEnoughQuestions": "Bu kategoride düello için henüz yeterli soru yok. Lütfen daha sonra tekrar dene.",
+  "@srvErrDuelNotEnoughQuestions": {
+    "description": "Sunucu hata sebebi: duelNotEnoughQuestions"
+  },
+  "srvErrDuelAlreadyOpen": "Bu arkadaşınla açık bir düellon zaten var.",
+  "@srvErrDuelAlreadyOpen": {
+    "description": "Sunucu hata sebebi: duelAlreadyOpen"
+  },
+  "srvErrDuelNotYours": "Bu düello sana ait değil.",
+  "@srvErrDuelNotYours": {
+    "description": "Sunucu hata sebebi: duelNotYours"
+  },
+  "srvErrQuizNotEnoughQuestions": "Bu kategoride henüz yeterli soru yok. Lütfen daha sonra tekrar dene.",
+  "@srvErrQuizNotEnoughQuestions": {
+    "description": "Sunucu hata sebebi: quizNotEnoughQuestions"
+  },
+  "srvErrQuizInvalidAnswers": "Cevap listesi geçersiz.",
+  "@srvErrQuizInvalidAnswers": {
+    "description": "Sunucu hata sebebi: quizInvalidAnswers"
+  },
+  "srvErrQuizSessionNotFound": "Yarışma oturumu bulunamadı.",
+  "@srvErrQuizSessionNotFound": {
+    "description": "Sunucu hata sebebi: quizSessionNotFound"
+  },
+  "srvErrQuizSessionClosed": "Bu yarışma oturumu kapanmış.",
+  "@srvErrQuizSessionClosed": {
+    "description": "Sunucu hata sebebi: quizSessionClosed"
+  },
+  "srvErrGameInvalidData": "Oyun verisi geçersiz.",
+  "@srvErrGameInvalidData": {
+    "description": "Sunucu hata sebebi: gameInvalidData"
+  },
+  "srvErrGameSessionNotFound": "Oyun oturumu bulunamadı.",
+  "@srvErrGameSessionNotFound": {
+    "description": "Sunucu hata sebebi: gameSessionNotFound"
+  },
+  "srvErrEmailNotVerified": "Ödül talebi için önce e-posta adresini doğrulamalısın.",
+  "@srvErrEmailNotVerified": {
+    "description": "Sunucu hata sebebi: emailNotVerified"
+  },
+  "srvErrRewardUnavailable": "Bu ödül şu anda mevcut değil.",
+  "@srvErrRewardUnavailable": {
+    "description": "Sunucu hata sebebi: rewardUnavailable"
+  },
+  "srvErrRewardInvalidPrice": "Ödül fiyatı geçersiz.",
+  "@srvErrRewardInvalidPrice": {
+    "description": "Sunucu hata sebebi: rewardInvalidPrice"
+  },
+  "srvErrRewardOutOfStock": "Bu ödülün stoğu tükendi.",
+  "@srvErrRewardOutOfStock": {
+    "description": "Sunucu hata sebebi: rewardOutOfStock"
+  },
+  "srvErrAccountTooNew": "Ödül talebi için hesabın en az {days} günlük olmalı.",
+  "@srvErrAccountTooNew": {
+    "description": "Sunucu hata sebebi: accountTooNew",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "srvErrClaimsPending": "Bekleyen talepler sonuçlanmadan yeni talep oluşturamazsın.",
+  "@srvErrClaimsPending": {
+    "description": "Sunucu hata sebebi: claimsPending"
+  },
+  "srvErrClaimAlreadyPending": "Bu ödül için zaten bekleyen bir talebin var.",
+  "@srvErrClaimAlreadyPending": {
+    "description": "Sunucu hata sebebi: claimAlreadyPending"
+  },
+  "srvFieldConsent": "Açık rıza",
+  "srvFieldFriend": "Arkadaş",
+  "srvFieldNotification": "Bildirim",
+  "srvFieldAnswer": "Cevap",
+  "srvFieldReview": "Değerlendirme",
+  "srvFieldStatus": "Durum",
+  "srvFieldDuel": "Düello",
+  "srvFieldAccessReason": "Erişim gerekçesi",
+  "srvFieldActivityType": "Faaliyet türü",
+  "srvFieldDisplayName": "Görünen ad",
+  "srvFieldProof": "Kanıt",
+  "srvFieldCategory": "Kategori",
+  "srvFieldBookTitle": "Kitap adı",
+  "srvFieldUser": "Kullanıcı",
+  "srvFieldUsername": "Kullanıcı adı",
+  "srvFieldUserRole": "Kullanıcı rolü",
+  "srvFieldTextLanguage": "Metin dili",
+  "srvFieldDistanceKm": "Mesafe (km)",
+  "srvFieldNote": "Not",
+  "srvFieldRead": "Okundu",
+  "srvFieldSession": "Oturum",
+  "srvFieldPageSize": "Sayfa boyutu",
+  "srvFieldPageCount": "Sayfa sayısı",
+  "srvFieldQuestionIndex": "Soru sırası",
+  "srvFieldClaim": "Talep",
+  "srvFieldTransitMode": "Toplu taşıma türü",
+  "srvFieldReply": "Yanıt",
+  "srvFieldAuthorName": "Yazar adı",
+  "srvFieldPermission": "Yetki",
+  "srvFieldReward": "Ödül",
+  "srvFieldRequest": "İstek",
+  "errorPermissionDenied": "Bu içerik veya işlem için yetkin yok.",
+  "@errorPermissionDenied": {
+    "description": "Firestore/sunucu permission-denied (ham teknik metin yerine)"
+  },
+  "errorTooManyRequests": "Şu anda çok fazla istek var. Biraz bekleyip tekrar dene.",
+  "@errorTooManyRequests": {
+    "description": "resource-exhausted (kota/oran sınırı)"
+  },
+  "errorLoadFailed": "İçerik şu anda yüklenemedi. Lütfen daha sonra tekrar dene.",
+  "@errorLoadFailed": {
+    "description": "Liste/akış yüklenirken bilinmeyen hata (ErrorText genel mesajı)"
+  },
+  "srvErrUsernameInappropriate": "Bu kullanıcı adı uygun değil. Lütfen başka bir kullanıcı adı seç.",
+  "srvErrDisplayNameInappropriate": "Bu görünen ad uygun değil. Lütfen başka bir ad seç.",
+  "srvErrSocialBlocked": "Bu kullanıcıyla şu anda etkileşim kurulamıyor.",
+  "srvErrBlockSelf": "Kendini engelleyemezsin.",
+  "srvErrReportSelf": "Kendini şikâyet edemezsin.",
+  "srvErrReportLimit": "Bugün çok fazla şikâyet gönderdin. Lütfen daha sonra tekrar dene.",
+  "userActionsReport": "Şikâyet et",
+  "userActionsBlock": "Engelle",
+  "userActionsUnblock": "Engeli kaldır",
+  "reportTitle": "Kullanıcıyı şikâyet et",
+  "reportReasonInappropriateName": "Uygunsuz kullanıcı adı veya görünen ad",
+  "reportReasonHarassment": "Rahatsız edici davranış",
+  "reportReasonCheating": "Hile veya kötüye kullanım",
+  "reportReasonOther": "Diğer",
+  "reportNoteLabel": "Açıklama (isteğe bağlı)",
+  "reportPrivacyNote": "Şikâyetin gizlidir; kimliğin şikâyet edilen kullanıcıyla paylaşılmaz.",
+  "reportSend": "Gönder",
+  "reportSent": "Şikâyetin alındı. İnceleyeceğiz.",
+  "reportAlready": "Bu kullanıcı için incelenmekte olan bir şikâyetin zaten var.",
+  "blockConfirmTitle": "{name} engellensin mi?",
+  "@blockConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "blockConfirmBody": "Arkadaşlığınız kaldırılır; bekleyen istekler ve başlamamış düello davetleri iptal edilir. Birbirinize arkadaşlık isteği veya düello daveti gönderemezsiniz. Başlamış düellolar normal şekilde sonuçlanır. Engeli Profil > Engellenen kullanıcılar bölümünden kaldırabilirsin.",
+  "blockDone": "{name} engellendi.",
+  "@blockDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "unblockDone": "Engel kaldırıldı.",
+  "blockedUsersTitle": "Engellenen kullanıcılar",
+  "blockedUsersEmpty": "Engellediğin kimse yok.",
+  "bookSubmitted": "Kitabın yönetici onayına gönderildi. XP, onaylandıktan sonra kazanılır.",
+  "bookSubmittedDuplicate": "Kitabın onaya gönderildi. Bu kitabı daha önce eklediğin için onaylansa da XP kazandırmaz.",
+  "bookTextInvalid": "{field} harf veya rakam içermeli.",
+  "@bookTextInvalid": {
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "booksStatusPending": "Onay bekliyor",
+  "booksStatusRejected": "Reddedildi",
+  "booksStatusCancelled": "İptal edildi",
+  "booksPendingXp": "XP onaydan sonra",
+  "booksRejectReason": "Ret gerekçesi: {reason}",
+  "@booksRejectReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "booksCancelAction": "Talebi iptal et",
+  "booksCancelBody": "\"{title}\" için onay talebin iptal edilecek. İstersen daha sonra yeniden gönderebilirsin.",
+  "@booksCancelBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "booksCancelled": "Talep iptal edildi.",
+  "booksResubmitAction": "Düzelt ve yeniden gönder",
+  "booksRemoveAction": "Listeden kaldır",
+  "booksRemoved": "Listeden kaldırıldı.",
+  "booksDeleteBodyXp": "\"{title}\" listenden kaldırılacak ve bu kitaptan kazandığın {xp} XP geri alınacak (harcanabilir bakiyen: {balance} XP). Rozetlerin ve tamamlanmış görevlerin korunur. Bu kitabı yeniden eklersen tekrar XP kazanamazsın.",
+  "@booksDeleteBodyXp": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "xp": {
+        "type": "int"
+      },
+      "balance": {
+        "type": "int"
+      }
+    }
+  },
+  "booksDeleteBodyNoXp": "\"{title}\" listenden kaldırılacak. Bu kitap XP kazandırmadığı için bakiyen değişmez.",
+  "@booksDeleteBodyNoXp": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "booksDeleteBlockedTitle": "Kitap silinemiyor",
+  "booksDeleteBlockedBody": "Bu kitabı silmek için kitaptan kazandığın XP'nin geri alınması gerekiyor, ancak harcanabilir bakiyen yetersiz.\nMevcut bakiye: {balance} XP\nGerekli XP: {required} XP\nEksik XP: {missing} XP",
+  "@booksDeleteBlockedBody": {
+    "placeholders": {
+      "balance": {
+        "type": "int"
+      },
+      "required": {
+        "type": "int"
+      },
+      "missing": {
+        "type": "int"
+      }
+    }
+  },
+  "booksDeletedXp": "Kitap silindi; {xp} XP geri alındı.",
+  "@booksDeletedXp": {
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
+  "booksDecisionsTitle": "Kitap talebi sonuçları",
+  "booksDecisionApproved": "\"{title}\" onaylandı · +{xp} XP",
+  "@booksDecisionApproved": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
+  "booksDecisionRejected": "\"{title}\" reddedildi: {reason}",
+  "@booksDecisionRejected": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "booksAdminDeleted": "\"{title}\" bir yönetici tarafından {date} tarihinde silindi.",
+  "@booksAdminDeleted": {
+    "description": "T-4 yönetici kitap silme bildirimi",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "booksAdminDeletedNoDate": "\"{title}\" bir yönetici tarafından silindi.",
+  "@booksAdminDeletedNoDate": {
+    "description": "T-4 yönetici kitap silme bildirimi",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "booksAdminDeletedReason": "Gerekçe: {reason}",
+  "@booksAdminDeletedReason": {
+    "description": "T-4 yönetici kitap silme bildirimi",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "booksAdminDeletedXp": "Toplam XP'nden {total} XP, harcanabilir XP'nden {spendable} XP düşüldü.",
+  "@booksAdminDeletedXp": {
+    "description": "T-4 yönetici kitap silme bildirimi",
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "spendable": {
+        "type": "int"
+      }
+    }
+  },
+  "booksAdminDeletedNoXp": "XP'n değişmedi.",
+  "@booksAdminDeletedNoXp": {
+    "description": "T-4 yönetici kitap silme bildirimi"
+  },
+  "booksAdminDeletedAppeal": "Bu işlemin hatalı olduğunu düşünüyorsan 30 gün içinde destek üzerinden itiraz edebilirsin.",
+  "@booksAdminDeletedAppeal": {
+    "description": "T-4 yönetici kitap silme bildirimi"
+  },
+  "booksDecisionsDismiss": "Anladım",
+  "srvErrBookAlreadyPending": "Bu kitap için zaten onay bekleyen bir talebin var.",
+  "srvErrBookPendingReview": "Bu kitap yönetici onayı bekliyor; bu işlem şimdilik yapılamaz.",
+  "srvErrBookSubmissionClosed": "Bu kitap talebi artık beklemede değil.",
+  "srvErrBookDeleteInsufficientXp": "Bu kitabı silmek için yeterli XP bakiyen yok.",
+  "srvErrTooManyStarts": "Çok hızlı yeni oyun başlatıyorsun. Lütfen biraz bekleyip tekrar dene.",
+  "srvErrBookAlreadyInList": "Bu kitap zaten kitap listende bulunuyor.",
+  "termsGateTitle": "Kullanım koşulları güncellendi",
+  "@termsGateTitle": {
+    "description": "K4 zorunlu koşul kabulü (2026-12-03; etkin değil — koşullar yürürlüğe girince gösterilir)"
+  },
+  "termsGateBody": "Uygulamayı kullanmaya devam etmek için yeni kullanım koşullarını okuyup kabul etmelisin. Kabul etmeden de hesabını silebilir, hukuki metinleri okuyabilir, destek ve itiraz için bize yazabilir ve açık rızanı geri çekebilirsin.",
+  "@termsGateBody": {
+    "description": "K4 zorunlu koşul kabulü (2026-12-03; etkin değil — koşullar yürürlüğe girince gösterilir)"
+  },
+  "termsGateNotNow": "Şimdi değil",
+  "@termsGateNotNow": {
+    "description": "K4 zorunlu koşul kabulü (2026-12-03; etkin değil — koşullar yürürlüğe girince gösterilir)"
+  },
+  "rightsTitle": "Temel haklar",
+  "@rightsTitle": {
+    "description": "K4 zorunlu koşul kabulü (2026-12-03; etkin değil — koşullar yürürlüğe girince gösterilir)"
+  },
+  "rightsIntro": "Yeni kullanım koşullarını kabul etmeden uygulamanın normal özelliklerini kullanamazsın. Aşağıdaki işlemler her zaman açıktır.",
+  "@rightsIntro": {
+    "description": "K4 zorunlu koşul kabulü (2026-12-03; etkin değil — koşullar yürürlüğe girince gösterilir)"
+  },
+  "rightsAcceptTerms": "Koşulları oku ve kabul et",
+  "@rightsAcceptTerms": {
+    "description": "K4 zorunlu koşul kabulü (2026-12-03; etkin değil — koşullar yürürlüğe girince gösterilir)"
+  },
+  "rightsLegalInfo": "Hukuki metinler, destek ve itiraz",
+  "@rightsLegalInfo": {
+    "description": "K4 zorunlu koşul kabulü (2026-12-03; etkin değil — koşullar yürürlüğe girince gösterilir)"
+  },
+  "rightsConsent": "KVKK ve açık rıza (rızayı geri çek)",
+  "@rightsConsent": {
+    "description": "K4 zorunlu koşul kabulü (2026-12-03; etkin değil — koşullar yürürlüğe girince gösterilir)"
+  },
+  "termsAcceptOffline": "Kabulünün kaydedilmesi için internet bağlantısı gerekiyor. Metinleri çevrimdışı okuyabilirsin; bağlantın gelince tekrar dene.",
+  "@termsAcceptOffline": {
+    "description": "K4 zorunlu koşul kabulü (2026-12-03; etkin değil — koşullar yürürlüğe girince gösterilir)"
+  },
+  "termsAppOutdated": "Uygulamanın bu sürümü güncel değil. Yeni koşulları kabul edebilmek için lütfen uygulamayı güncelle.",
+  "@termsAppOutdated": {
+    "description": "K4 zorunlu koşul kabulü (2026-12-03; etkin değil — koşullar yürürlüğe girince gösterilir)"
+  },
+  "termsUpcomingNotice": "Kullanım koşullarının yeni sürümü ({version}) {date} tarihinde yürürlüğe girecek.",
+  "@termsUpcomingNotice": {
+    "description": "K4 zorunlu koşul kabulü (2026-12-03; etkin değil — koşullar yürürlüğe girince gösterilir)",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "bookRejectCodeFakeRecord": "Sahte veya gerçek olmayan kayıt",
+  "@bookRejectCodeFakeRecord": {
+    "description": "Kitap reddi kategorisi (açıklama yoksa kullanıcıya gösterilir)"
+  },
+  "bookRejectCodeDuplicateRecord": "Yinelenen kayıt",
+  "@bookRejectCodeDuplicateRecord": {
+    "description": "Kitap reddi kategorisi (açıklama yoksa kullanıcıya gösterilir)"
+  },
+  "bookRejectCodeInvalidInfo": "Hatalı veya eksik kitap bilgisi",
+  "@bookRejectCodeInvalidInfo": {
+    "description": "Kitap reddi kategorisi (açıklama yoksa kullanıcıya gösterilir)"
+  },
+  "bookRejectCodeInappropriateContent": "Uygunsuz içerik",
+  "@bookRejectCodeInappropriateContent": {
+    "description": "Kitap reddi kategorisi (açıklama yoksa kullanıcıya gösterilir)"
+  },
+  "bookRejectCodeOther": "Kurallara uygun bulunmadı",
+  "@bookRejectCodeOther": {
+    "description": "Kitap reddi kategorisi (açıklama yoksa kullanıcıya gösterilir)"
+  }
+}

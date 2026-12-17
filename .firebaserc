@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "default": "demo-eko-okur",
+    "emulator": "demo-eko-okur",
+    "prod": "your-firebase-project-id"
+  }
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Eko Okur marka zemini — Flutter açılış ekranıyla (splash_screen.dart) aynı -->
+    <color name="ic_launcher_background">#07140F</color>
+    <color name="eko_splash_background">#07140F</color>
+</resources>

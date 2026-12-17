@@ -1,0 +1,13 @@
+{
+  "_aciklama": "KAPALI TEST onayı örneği. Gerçek dosya docs/legal/closed-test-approval.json adıyla YETKİLİ KİŞİ tarafından doldurulur (git'e eklenmez). Bu onay yalnızca kontrollü test hesaplarına açık dağıtıma izin verir; hukuki yayın onayının (release-approval.json) YERİNE GEÇMEZ.",
+  "scope": "closed-test",
+  "projectId": "your-firebase-project-id",
+  "approvedBy": "[Ad Soyad]",
+  "approvedAt": "[YYYY-AA-GG]",
+  "validUntil": "[YYYY-AA-GG — isteğe bağlı; geçince dağıtım engellenir]",
+  "acknowledgements": {
+    "publicSignupDisabled": false,
+    "testersOnly": false,
+    "notPublicRelease": false
+  }
+}

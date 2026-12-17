@@ -1,0 +1,180 @@
+rules_version = '2';
+
+// ADAY KURAL — K4 zorunlu kullanım koşulu kabulü (2026-12-03). AKTİF DEĞİL: aktif dosya `firestore.rules` DEĞİŞMEDİ.
+// Yalnızca izole emulator testlerinde doğrulanır (functions/test/integration/terms-candidate-rules.test.ts).
+// Fark (aktif kurala göre YALNIZCA şu kadar):
+//   termsOk(): sunucu aynası `legalState/current` (Admin SDK yazar; istemciye kapalı) zorunlu kabul eşiği
+//   (`requiredTermsSeq`) tanımlıyorsa, okuyan kullanıcının `users/{uid}.consents.termsSeq` değeri en az bu eşik olmalı.
+//   Belge yoksa veya eşik null ise (bugünkü durum) davranış aktif kuralla AYNIDIR.
+//   Kapsam: diğer kullanıcıların verisini gösteren NORMAL özellik okumaları — publicProfiles (sıralama/arkadaş arama),
+//   friendRequests, rewards (market). Yönetici bu kısıttan muaftır.
+//   Kapsam DIŞI (temel haklar ve kapı için gerekli): kendi users/{uid} belgesi ve alt koleksiyonları (KVKK erişim
+//   hakkı + istemcinin koşul durumunu okuması), kendi ödül talepleri (bekleyen talepler iptal edilmez), config,
+//   adminRoles. İstemci yazması zaten her yerde kapalıdır (tüm normal işlemler callable → sunucu denetimi).
+// Maliyet: kapsamdaki her okuma isteğinde kural en fazla 2 `get` (legalState/current + users/{uid}) yapar; bunlar
+// Firestore'da belge okuması olarak ücretlendirilir (sorgu başına, döndürülen belge başına DEĞİL).
+
+// Eko Okur Firestore güvenlik kuralları
+// İlke: XP, görev, rozet, talep ve arkadaşlık gibi tüm durum değişiklikleri
+// yalnızca Cloud Functions (Admin SDK, kuralları atlar) üzerinden yapılır.
+// İstemci yalnızca kendi verisini OKUYABİLİR. Yöneticiler soru, ödül ve
+// yapılandırma belgelerini doğrudan düzenleyebilir.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    // N-3 (2026-11-28; kullanıcı onayıyla ETKİNLEŞTİRİLDİ 2026-11-30): yönetici = token talebi (admin == true) VE
+    // sunucu kontrollü adminRoles/{uid} belgesi. Yetkisi kaldırılan yöneticinin belgesi sunucuda HEMEN silinir; eski
+    // ID token'ı (≤1 saat) doğrudan Firestore'da artık işe yaramaz. Sıra önemli: token talebi yanlışsa exists() HİÇ
+    // değerlendirilmez → normal kullanıcılar için ek belge okuması/ücret YOK; yönetici isteği başına +1 okuma
+    // (aynı istek içinde önbelleğe alınır; liste sorgusunda belge başına değil sorgu başına).
+    function isAdmin() {
+      return signedIn() && request.auth.token.admin == true
+        && exists(/databases/$(database)/documents/adminRoles/$(request.auth.uid));
+    }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+    function termsOk() {
+      let st = /databases/$(database)/documents/legalState/current;
+      return !exists(st)
+        || get(st).data.get('requiredTermsSeq', null) == null
+        || get(/databases/$(database)/documents/users/$(request.auth.uid)).data.get('consents', {}).get('termsSeq', 0)
+             >= get(st).data.requiredTermsSeq;
+    }
+
+    // ---------- Kullanıcı (özel) ----------
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow write: if false;
+
+      // Kitap ekleme/düzenleme/silme yalnızca addBook/updateBook/deleteBook ile yapılır.
+      // bookKeys (XP kazanım geçmişi) istemciden asla değiştirilemez veya silinemez.
+      match /{sub}/{docId} {
+        allow read: if isAdmin()
+          || (isOwner(uid) && sub in ['books', 'activities', 'periods', 'ledger', 'friends', 'bookKeys', 'duels']);
+        allow write: if false;
+      }
+    }
+
+    // ---------- Herkese açık profil (liderlik tablosu, arama) ----------
+    match /publicProfiles/{uid} {
+      allow read: if signedIn() && (isAdmin() || termsOk());
+      allow write: if false;
+    }
+
+    // Kullanıcı adı rezervasyonları yalnızca sunucu tarafından kullanılır.
+    match /usernames/{name} {
+      allow read, write: if false;
+    }
+
+    // ---------- Arkadaşlık istekleri ----------
+    match /friendRequests/{id} {
+      allow read: if signedIn()
+        && (resource.data.from == request.auth.uid || resource.data.to == request.auth.uid)
+        && termsOk();
+      allow write: if false;
+    }
+
+    // ---------- Ortak metin doğrulaması (2026-11-27, iki dilli içerik) ----------
+    // En az bir boşluk dışı karakter içeren, uzunluğu [min, max] aralığında metin.
+    function hasText(v, min, max) {
+      return v is string && v.size() >= min && v.size() <= max && v.matches('(.|[[:space:]])*[^[:space:]](.|[[:space:]])*');
+    }
+    function fourOptions(o) {
+      return o is list && o.size() == 4
+        && hasText(o[0], 1, 200) && hasText(o[1], 1, 200) && hasText(o[2], 1, 200) && hasText(o[3], 1, 200);
+    }
+
+    // ---------- Bilgi yarışması ----------
+    // Doğru cevaplar bu koleksiyonda olduğundan normal kullanıcı OKUYAMAZ.
+    // 2026-11-27: yeni soruda ve İÇERİK düzenlemesinde Türkçe + İngilizce (metin + 4 seçenek) zorunlu;
+    // böylece var olan İngilizce alanlar silinemez/boşaltılamaz. İngilizcesi eksik eski belgelerde yalnızca
+    // "Yayında" (published) değiştirilebilir. Admin SDK (seed, l10n-content, Cloud Functions) kuralları atlar.
+    match /quizQuestions/{id} {
+      allow read: if isAdmin();
+      allow delete: if isAdmin();
+      allow create: if isAdmin() && validQuestion(request.resource.data);
+      allow update: if isAdmin() && (publishOnlyChange() || validQuestion(request.resource.data));
+    }
+    function validQuestion(q) {
+      return hasText(q.text, 5, 500) && fourOptions(q.options)
+        && hasText(q.text_en, 5, 500) && fourOptions(q.options_en)
+        && q.correctIndex is int && q.correctIndex >= 0 && q.correctIndex <= 3
+        && q.category in ['environment', 'literature', 'general']
+        && q.published is bool
+        && (!('explanation' in q) || q.explanation == null || (q.explanation is string && q.explanation.size() <= 1000));
+    }
+    // Yalnızca "Yayında" anahtarı değişiyor (panelin liste anahtarı); içerik alanlarına dokunulmuyor.
+    function publishOnlyChange() {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(['published'])
+        && request.resource.data.published is bool;
+    }
+
+    match /quizSessions/{id} { allow read, write: if false; }
+    match /gameSessions/{id} { allow read, write: if false; }
+
+    // ---------- Arkadaş düellosu ----------
+    // Tüm durum (sorular, cevaplar, doğru cevap anahtarı) yalnızca Cloud Functions ile
+    // okunur/yazılır. Kullanıcıya özel özet kartları users/{uid}/duels altındadır (yukarıda).
+    match /duelSessions/{id} { allow read, write: if false; }
+    match /duelLocks/{id} { allow read, write: if false; }
+
+    // ---------- Market ----------
+    // 2026-11-27: yeni ödülde ve İÇERİK düzenlemesinde Türkçe + İngilizce ad/açıklama zorunlu (var olan
+    // İngilizce alanlar silinemez/boşaltılamaz). İngilizcesi eksik eski belgede yalnızca `active` değiştirilebilir.
+    // Stok düşüşü/iadesi Cloud Functions (Admin SDK) ile yapılır, bu kurallardan etkilenmez.
+    match /rewards/{id} {
+      allow read: if signedIn() && (isAdmin() || termsOk());
+      allow delete: if false;
+      allow create: if isAdmin() && validRewardBase(request.resource.data) && validRewardText(request.resource.data);
+      allow update: if isAdmin() && validRewardBase(request.resource.data)
+        && (validRewardText(request.resource.data)
+            || request.resource.data.diff(resource.data).affectedKeys().hasOnly(['active', 'updatedAt']));
+    }
+    function validRewardBase(r) {
+      return r.name is string
+        && r.priceXp is int && r.priceXp > 0 && r.priceXp <= 1000000
+        && r.active is bool
+        && (r.stock == null || (r.stock is int && r.stock >= 0))
+        && (!('icon' in r) || r.icon == null || (r.icon is string && r.icon.size() <= 40))
+        && (!('order' in r) || r.order is int);
+    }
+    function validRewardText(r) {
+      return hasText(r.name, 1, 80) && hasText(r.description, 1, 500)
+        && hasText(r.name_en, 1, 80) && hasText(r.description_en, 1, 500);
+    }
+
+    match /rewardClaims/{id} {
+      allow read: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
+      allow write: if false; // XP iadesi tutarlılığı için yalnızca adminUpdateClaim
+    }
+
+    // ---------- Yapılandırma ----------
+    match /config/{doc} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    // ---------- Yönetici bildirimleri ----------
+    // Yalnızca yöneticiler okur; oluşturma/okundu işaretleme yalnızca Cloud Functions ile
+    // (adminMarkNotifications sunucuda requireAdmin ile yetki doğrular).
+    match /adminNotifications/{id} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+
+    match /adminAudit/{id} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+
+    // N-3: güncel yönetici yetkisi kaydı. Yalnızca sunucu (Admin SDK: adminSetRole, set-admin, sync-admin-roles)
+    // yazar; istemci (yönetici dahil) OLUŞTURAMAZ/DEĞİŞTİREMEZ/SİLEMEZ. Kullanıcı yalnızca KENDİ kaydını okuyabilir
+    // (panel yetki durumunu gösterebilsin); başkasınınkini ve listeyi okuyamaz.
+    match /adminRoles/{uid} {
+      allow get: if isOwner(uid);
+      allow list: if false;
+      allow write: if false;
+    }
+  }
+}

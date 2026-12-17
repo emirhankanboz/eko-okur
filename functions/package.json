@@ -1,0 +1,36 @@
+{
+  "name": "eko-okur-functions",
+  "private": true,
+  "description": "Eko Okur - Firebase Cloud Functions (TypeScript)",
+  "main": "lib/src/index.js",
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:watch": "tsc -p tsconfig.json --watch",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "test:unit": "npm run build && node --test \"lib/test/unit/**/*.test.js\"",
+    "test:integration": "node --test --test-concurrency=1 \"lib/test/integration/**/*.test.js\"",
+    "test:emulator": "powershell -NoProfile -ExecutionPolicy Bypass -File ../scripts/test-functions-isolated.ps1",
+    "seed:emulator": "npm run build && node lib/scripts/seed.js --emulator",
+    "seed:live": "npm run build && node lib/scripts/seed.js --live",
+    "admin:emulator": "npm run build && node lib/scripts/set-admin.js --emulator",
+    "admin:live": "npm run build && node lib/scripts/set-admin.js --live",
+    "closed-test:emulator": "npm run build && node lib/scripts/closed-test.js --emulator",
+    "closed-test:live": "npm run build && node lib/scripts/closed-test.js --live",
+    "serve": "npm run build && cd .. && firebase emulators:start --project demo-eko-okur",
+    "deploy": "cd .. && firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "dependencies": {
+    "firebase-admin": "^14.5.1",
+    "firebase-functions": "^7.4.0"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^4.0.1",
+    "@types/node": "^22.15.0",
+    "firebase": "^11.10.0",
+    "typescript": "^5.8.3"
+  }
+}

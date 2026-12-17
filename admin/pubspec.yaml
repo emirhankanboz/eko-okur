@@ -1,0 +1,42 @@
+name: eko_okur_admin
+description: "Eko Okur yönetici paneli (Flutter Web)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.0
+  cloud_firestore: ^6.0.0
+  cloud_functions: ^6.0.0
+  firebase_storage: ^13.0.0
+  file_picker: ^10.0.0
+  url_launcher: ^6.3.1
+  # Kanıt dosyasını paylaşılabilir indirme bağlantısı olmadan açmak için (2026-11-27); zaten geçişli bağımlılıktı.
+  web: ^1.1.2
+  intl: any
+  firebase_app_check: ^0.4.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  # N-2 (2026-11-28): Flutter web motoru 'Roboto' ailesi FontManifest'te yoksa varsayılan yazı tipini çalışma anında
+  # fonts.gstatic.com'dan indirir. Aynı yazı tipi (Flutter SDK'nın material_fonts kopyası, Apache 2.0 — lisans aynı
+  # klasörde) panele gömülür → harici yazı tipi isteği yok. Yalnızca Regular: CDN'den de yalnızca Regular yükleniyordu
+  # (kalın yazılar aynı şekilde motorca üretilir) → görünüm değişmez.
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/roboto/Roboto-Regular.ttf
+  assets:
+    - assets/fonts/roboto/LICENSE.txt

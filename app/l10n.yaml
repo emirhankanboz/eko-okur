@@ -1,0 +1,10 @@
+# Flutter gen-l10n yapılandırması (bkz. https://docs.flutter.dev/ui/accessibility-and-internationalization/internationalization)
+# Şablon dil Türkçedir: yeni bir metin önce app_tr.arb'ye eklenir, sonra diğer dillere.
+# Yeni dil eklemek: lib/l10n/app_<kod>.arb oluşturup LocaleController.supported listesine ekleyin.
+arb-dir: lib/l10n
+template-arb-file: app_tr.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+preferred-supported-locales: [tr]
+# Şablonda olup başka dilde eksik kalan anahtarlar bu dosyaya yazılır (build/ Git'e girmez).
+untranslated-messages-file: build/l10n_untranslated.json

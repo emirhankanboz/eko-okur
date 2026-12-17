@@ -1,0 +1,3 @@
+/* Eko Okur — Info.plist English strings (2026-11-28). Must be added to the Runner target in Xcode (docs/IOS_MAC_CHECKLIST.md). */
+"CFBundleDisplayName" = "Eko Okur";
+"NSPhotoLibraryAddUsageDescription" = "We ask for permission so you can save badge and reward share cards to your photos.";

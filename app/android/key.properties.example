@@ -1,0 +1,13 @@
+# Release (Play App Signing YÜKLEME anahtarı) imzalama şablonu.
+# Bu dosyayı aynı klasörde "key.properties" adıyla kopyalayın. key.properties ve *.jks .gitignore ile engellidir.
+#
+# Bu dosya YALNIZCA gizli olmayan bilgileri tutar:
+#   storeFile : anahtar dosyasının MUTLAK yolu — PROJE KLASÖRÜNÜN DIŞINDA olmalı (içindeyse release durur).
+#               Windows'ta eğik çizgi (/) kullanın.
+#   keyAlias  : anahtar takma adı.
+#
+# PAROLA YAZMAYIN: dosyada parola alanı (storePassword/keyPassword vb.) varsa HER Gradle derlemesi durur.
+# Parola yalnızca derleme sırasında geçici ortam değişkeniyle verilir; bunu gizli girişle yapan betik:
+#   powershell -ExecutionPolicy Bypass -File scripts\build-android-release.ps1
+storeFile=C:/Users/KULLANICI/.eko-okur-imza/upload-keystore.jks
+keyAlias=upload
